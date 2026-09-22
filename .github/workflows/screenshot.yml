@@ -1,0 +1,44 @@
+name: Daily Screenshot
+
+on:
+  schedule:
+    # These must exactly match the cron strings in daily_screenshot.py TIME_OPTIONS
+    - cron: "30 3 * * *"   # 09:00 IST
+    - cron: "0 8 * * *"    # 13:30 IST
+    - cron: "15 13 * * *"  # 18:45 IST
+    - cron: "45 15 * * *"  # 21:15 IST
+  workflow_dispatch: {}    # lets you trigger it manually from the Actions tab, for testing
+
+permissions:
+  contents: write
+
+jobs:
+  screenshot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Run screenshot script
+        env:
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: python daily_screenshot.py
+
+      - name: Commit and push screenshots (if any were taken)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add screenshots/
+          git diff --staged --quiet || git commit -m "Add screenshots $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
