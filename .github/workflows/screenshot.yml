@@ -24,9 +24,12 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install Tesseract OCR
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+
       - name: Install dependencies
         run: |
-          pip install playwright
+          pip install playwright pytesseract pillow
           playwright install --with-deps chromium
 
       - name: Run screenshot script
