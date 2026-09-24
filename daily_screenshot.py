@@ -22,13 +22,15 @@ import logging
 from datetime import datetime, timezone
 from pathlib import Path
 
+import pytesseract
+from PIL import Image
 from playwright.sync_api import sync_playwright
 
 # ---------------------------------------------------------------------------
 # CONFIG - edit these
 # ---------------------------------------------------------------------------
 
-URL = "https://gardenhighschool.in/"
+URL = "https://example.com"
 
 # Each entry: ("label shown in logs", "cron string in UTC")
 # These MUST exactly match the cron entries in .github/workflows/screenshot.yml
@@ -45,6 +47,9 @@ INTERVAL_SECONDS = 3
 PAGE_LOAD_TIMEOUT_MS = 30_000
 OUTPUT_DIR = Path("screenshots")
 
+# Set to False if you only want the images, without OCR text extraction
+RUN_OCR = True
+
 # ---------------------------------------------------------------------------
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
@@ -58,6 +63,18 @@ def pick_todays_slot() -> tuple[str, str]:
     chosen = rng.choice(TIME_OPTIONS)
     log.info(f"Today ({today_str}) the chosen slot is: {chosen[0]} (cron: {chosen[1]})")
     return chosen
+
+
+def extract_text(image_path: Path) -> Path:
+    """Run OCR (Tesseract) on the image and save the extracted text next to it."""
+    text_path = image_path.with_suffix(".txt")
+    try:
+        text = pytesseract.image_to_string(Image.open(image_path))
+        text_path.write_text(text, encoding="utf-8")
+        log.info(f"Saved OCR text -> {text_path}")
+    except Exception as e:
+        log.error(f"OCR failed for {image_path}: {e}")
+    return text_path
 
 
 def take_screenshots():
@@ -83,6 +100,8 @@ def take_screenshots():
             try:
                 page.screenshot(path=str(filename), full_page=True)
                 log.info(f"Saved {filename}")
+                if RUN_OCR:
+                    extract_text(filename)
             except Exception as e:
                 log.error(f"Screenshot {i} failed: {e}")
 
