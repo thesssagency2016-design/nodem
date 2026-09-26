@@ -1,18 +1,8 @@
 """
-Daily Screenshot Bot - GitHub Actions edition
+
 ===============================================
 
-This script is designed to be triggered by GitHub Actions on a schedule.
-GitHub Actions can only trigger jobs at FIXED times (in UTC) - it cannot
-"pick a random time" by itself. So instead, we give it MULTIPLE fixed
-trigger times (one per option you want), and every time it wakes up,
-this script recalculates - using today's date as the random seed -
-which one of those times was "chosen" for today. Since the seed is the
-same for every trigger on the same day, every trigger independently
-computes the SAME answer. Only the trigger that matches actually takes
-screenshots; the rest exit immediately without doing anything.
 
-You should NOT need to edit this file except the CONFIG section below.
 """
 
 import os
@@ -23,14 +13,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import pytesseract
-from PIL import Image
+from PIL import Image, ImageOps
 from playwright.sync_api import sync_playwright
 
 # ---------------------------------------------------------------------------
 # CONFIG - edit these
 # ---------------------------------------------------------------------------
 
-URL = "https://gardenhighschool.in/"
+URL = "https://example.com"
 
 # Each entry: ("label shown in logs", "cron string in UTC")
 # These MUST exactly match the cron entries in .github/workflows/screenshot.yml
@@ -49,6 +39,13 @@ OUTPUT_DIR = Path("screenshots")
 
 # Set to False if you only want the images, without OCR text extraction
 RUN_OCR = True
+
+# Screenshot pixel density. 1 = normal, 2 = double resolution (much better for
+# small text like captions/labels, at the cost of larger image files).
+DEVICE_SCALE_FACTOR = 2
+
+# How much to further enlarge the image just before OCR (helps small text).
+OCR_UPSCALE_FACTOR = 2
 
 # ---------------------------------------------------------------------------
 
@@ -69,7 +66,20 @@ def extract_text(image_path: Path) -> Path:
     """Run OCR (Tesseract) on the image and save the extracted text next to it."""
     text_path = image_path.with_suffix(".txt")
     try:
-        text = pytesseract.image_to_string(Image.open(image_path))
+        img = Image.open(image_path)
+
+        # Upscale further, since small text benefits a lot from more pixels
+        if OCR_UPSCALE_FACTOR != 1:
+            new_size = (img.width * OCR_UPSCALE_FACTOR, img.height * OCR_UPSCALE_FACTOR)
+            img = img.resize(new_size, Image.LANCZOS)
+
+        # Grayscale + auto-contrast: makes faint/small text stand out more
+        img = ImageOps.grayscale(img)
+        img = ImageOps.autocontrast(img)
+
+        # psm 11 = "sparse text": better for scattered short labels/captions
+        # (like names under thumbnails) than the default full-page mode.
+        text = pytesseract.image_to_string(img, config="--psm 11")
         text_path.write_text(text, encoding="utf-8")
         log.info(f"Saved OCR text -> {text_path}")
     except Exception as e:
@@ -86,7 +96,10 @@ def take_screenshots():
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        page = browser.new_page(viewport={"width": 1920, "height": 1080})
+        page = browser.new_page(
+            viewport={"width": 1920, "height": 1080},
+            device_scale_factor=DEVICE_SCALE_FACTOR,
+        )
 
         try:
             page.goto(URL, timeout=PAGE_LOAD_TIMEOUT_MS, wait_until="load")
