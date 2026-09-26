@@ -20,7 +20,7 @@ from playwright.sync_api import sync_playwright
 # CONFIG - edit these
 # ---------------------------------------------------------------------------
 
-URL = "https://gardenhighschool.in/"
+URL = "https://example.com"
 
 # Each entry: ("label shown in logs", "cron string in UTC")
 # These MUST exactly match the cron entries in .github/workflows/screenshot.yml
@@ -55,6 +55,10 @@ RETENTION_DAYS = 3
 
 # Supabase table to upsert extracted entries into (see supabase_setup.sql)
 SUPABASE_TABLE = "birthday_list"
+
+# Supabase table to upsert full raw OCR text into, one row per screenshot,
+# so the whole scan is searchable from a frontend later.
+SUPABASE_RAW_TABLE = "scan_text"
 
 # ---------------------------------------------------------------------------
 
@@ -169,6 +173,42 @@ def push_to_supabase(entries: list[dict], scan_date: str):
         log.error(f"Supabase push error: {e}")
 
 
+def push_raw_text(shot_filename: str, raw_text: str, scan_date: str):
+    """Upsert the full raw OCR text for one screenshot into Supabase, for later full-text search."""
+    url = os.environ.get("SUPABASE_URL")
+    key = os.environ.get("SUPABASE_SERVICE_KEY")
+
+    if not url or not key:
+        log.warning("SUPABASE_URL or SUPABASE_SERVICE_KEY not set - skipping raw text upload.")
+        return
+
+    if not raw_text.strip():
+        log.info(f"No OCR text for {shot_filename} - skipping raw text upload.")
+        return
+
+    endpoint = f"{url}/rest/v1/{SUPABASE_RAW_TABLE}"
+    headers = {
+        "apikey": key,
+        "Authorization": f"Bearer {key}",
+        "Content-Type": "application/json",
+        "Prefer": "resolution=merge-duplicates",  # upsert on unique(scan_date, shot_filename)
+    }
+    row = {
+        "scan_date": scan_date,
+        "shot_filename": shot_filename,
+        "raw_text": raw_text,
+    }
+
+    try:
+        resp = requests.post(endpoint, headers=headers, json=[row], timeout=30)
+        if resp.status_code in (200, 201):
+            log.info(f"Pushed raw text for {shot_filename} to Supabase.")
+        else:
+            log.error(f"Supabase raw text push failed ({resp.status_code}): {resp.text}")
+    except Exception as e:
+        log.error(f"Supabase raw text push error: {e}")
+
+
 def cleanup_old_screenshots():
     """Delete date-folders under OUTPUT_DIR older than RETENTION_DAYS."""
     if not OUTPUT_DIR.exists():
@@ -220,7 +260,9 @@ def take_screenshots():
                 if RUN_OCR:
                     text_path = extract_text(filename)
                     if text_path.exists():
-                        all_entries.extend(parse_name_class_pairs(text_path.read_text(encoding="utf-8")))
+                        shot_text = text_path.read_text(encoding="utf-8")
+                        all_entries.extend(parse_name_class_pairs(shot_text))
+                        push_raw_text(filename.name, shot_text, today)
             except Exception as e:
                 log.error(f"Screenshot {i} failed: {e}")
 
