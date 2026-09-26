@@ -29,13 +29,15 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install playwright pytesseract pillow
+          pip install playwright pytesseract pillow requests
           playwright install --with-deps chromium
 
       - name: Run screenshot script
         env:
           GITHUB_EVENT_NAME: ${{ github.event_name }}
           GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: python daily_screenshot.py
 
       - name: Commit and push screenshots (if any were taken)
