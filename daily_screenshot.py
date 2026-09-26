@@ -20,7 +20,7 @@ from playwright.sync_api import sync_playwright
 # CONFIG - edit these
 # ---------------------------------------------------------------------------
 
-URL = "https://example.com"
+URL = "https://gardenhighschool.in/"
 
 # Each entry: ("label shown in logs", "cron string in UTC")
 # These MUST exactly match the cron entries in .github/workflows/screenshot.yml
