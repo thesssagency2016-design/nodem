@@ -1,17 +1,17 @@
 """
 
-===============================================
-
-
 """
 
 import os
+import re
 import random
 import time
 import logging
-from datetime import datetime, timezone
+import shutil
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
+import requests
 import pytesseract
 from PIL import Image, ImageOps
 from playwright.sync_api import sync_playwright
@@ -45,7 +45,16 @@ RUN_OCR = True
 DEVICE_SCALE_FACTOR = 2
 
 # How much to further enlarge the image just before OCR (helps small text).
-OCR_UPSCALE_FACTOR = 2
+# Kept at 1 (off) since DEVICE_SCALE_FACTOR above already sharpens things up -
+# stacking both makes OCR much slower for little extra accuracy. Bump this
+# back to 2 only if text is still too small/blurry after testing.
+OCR_UPSCALE_FACTOR = 1
+
+# How many days of raw screenshots/text to keep in the repo before auto-deleting.
+RETENTION_DAYS = 3
+
+# Supabase table to upsert extracted entries into (see supabase_setup.sql)
+SUPABASE_TABLE = "birthday_list"
 
 # ---------------------------------------------------------------------------
 
@@ -87,12 +96,107 @@ def extract_text(image_path: Path) -> Path:
     return text_path
 
 
+def parse_name_class_pairs(text: str) -> list[dict]:
+    """
+    Generic extractor: finds lines that look like "Class - <something>"
+    and treats the nearest preceding non-empty line as the person's name.
+    Works for any list styled like "NAME" / "Class - X-Y", such as the
+    birthday carousel. Tune the regex below if your real site's wording
+    differs (e.g. "Grade" instead of "Class").
+    """
+    lines = [l.strip() for l in text.splitlines()]
+    class_pattern = re.compile(r"class\s*-\s*([A-Za-z0-9\-]+)", re.IGNORECASE)
+
+    results = []
+    for i, line in enumerate(lines):
+        match = class_pattern.search(line)
+        if not match:
+            continue
+        class_section = match.group(1).strip()
+
+        # walk backwards to find the nearest non-empty line = the name
+        name = None
+        for j in range(i - 1, max(i - 4, -1), -1):
+            candidate = lines[j].strip(" '\"‘’“”")
+            if candidate:
+                name = candidate
+                break
+
+        if name and len(name) > 1:
+            results.append({"name": name, "class_section": class_section})
+
+    return results
+
+
+def push_to_supabase(entries: list[dict], scan_date: str):
+    """Upsert extracted entries into Supabase, skipping duplicates for the same date+name."""
+    url = os.environ.get("SUPABASE_URL")
+    key = os.environ.get("SUPABASE_SERVICE_KEY")
+
+    if not url or not key:
+        log.warning("SUPABASE_URL or SUPABASE_SERVICE_KEY not set - skipping Supabase upload.")
+        return
+
+    # de-duplicate within today's batch itself (same name may appear on several shots)
+    unique = {}
+    for e in entries:
+        unique[(scan_date, e["name"].lower())] = {
+            "scan_date": scan_date,
+            "name": e["name"],
+            "class_section": e["class_section"],
+        }
+    rows = list(unique.values())
+
+    if not rows:
+        log.info("No name/class entries found today - nothing to push to Supabase.")
+        return
+
+    endpoint = f"{url}/rest/v1/{SUPABASE_TABLE}"
+    headers = {
+        "apikey": key,
+        "Authorization": f"Bearer {key}",
+        "Content-Type": "application/json",
+        "Prefer": "resolution=merge-duplicates",  # upsert on the unique(scan_date, name) constraint
+    }
+
+    try:
+        resp = requests.post(endpoint, headers=headers, json=rows, timeout=30)
+        if resp.status_code in (200, 201):
+            log.info(f"Pushed {len(rows)} entries to Supabase.")
+        else:
+            log.error(f"Supabase push failed ({resp.status_code}): {resp.text}")
+    except Exception as e:
+        log.error(f"Supabase push error: {e}")
+
+
+def cleanup_old_screenshots():
+    """Delete date-folders under OUTPUT_DIR older than RETENTION_DAYS."""
+    if not OUTPUT_DIR.exists():
+        return
+
+    cutoff = datetime.now(timezone.utc).date() - timedelta(days=RETENTION_DAYS)
+
+    for folder in OUTPUT_DIR.iterdir():
+        if not folder.is_dir():
+            continue
+        try:
+            folder_date = datetime.strptime(folder.name, "%Y-%m-%d").date()
+        except ValueError:
+            continue  # not a date-named folder, skip
+
+        if folder_date < cutoff:
+            shutil.rmtree(folder)
+            log.info(f"Deleted old screenshot folder: {folder}")
+
+
 def take_screenshots():
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     day_dir = OUTPUT_DIR / today
     day_dir.mkdir(parents=True, exist_ok=True)
 
     log.info(f"Starting screenshot run for {URL} -> {day_dir}")
+
+    all_entries = []
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -114,7 +218,9 @@ def take_screenshots():
                 page.screenshot(path=str(filename), full_page=True)
                 log.info(f"Saved {filename}")
                 if RUN_OCR:
-                    extract_text(filename)
+                    text_path = extract_text(filename)
+                    if text_path.exists():
+                        all_entries.extend(parse_name_class_pairs(text_path.read_text(encoding="utf-8")))
             except Exception as e:
                 log.error(f"Screenshot {i} failed: {e}")
 
@@ -122,6 +228,11 @@ def take_screenshots():
                 time.sleep(INTERVAL_SECONDS)
 
         browser.close()
+
+    if RUN_OCR:
+        push_to_supabase(all_entries, today)
+
+    cleanup_old_screenshots()
 
     log.info(f"Finished screenshot run for {today}")
 
