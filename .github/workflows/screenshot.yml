@@ -38,6 +38,7 @@ jobs:
           GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python daily_screenshot.py
 
       - name: Commit and push screenshots (if any were taken)
@@ -47,3 +48,17 @@ jobs:
           git add screenshots/
           git diff --staged --quiet || git commit -m "Add screenshots $(date -u +'%Y-%m-%d %H:%M UTC')"
           git push
+
+      # Catches failures BEFORE daily_screenshot.py even runs (checkout,
+      # Tesseract/dependency install, etc.) — daily_screenshot.py itself
+      # already sends its own start/success/failure notifications for
+      # anything that happens once it's running.
+      - name: Notify on infrastructure failure
+        if: failure()
+        run: |
+          curl -s \
+            -H "Title: Daily Screenshot - Job Failed" \
+            -H "Priority: urgent" \
+            -H "Tags: x" \
+            -d "The screenshot workflow failed before/outside the Python script (e.g. checkout, dependency install, or git push). Check the Actions log." \
+            "https://ntfy.sh/${{ secrets.NTFY_TOPIC }}"
