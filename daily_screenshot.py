@@ -1,5 +1,18 @@
 """
+Daily Screenshot Bot - GitHub Actions edition
+===============================================
 
+This script is designed to be triggered by GitHub Actions on a schedule.
+GitHub Actions can only trigger jobs at FIXED times (in UTC) - it cannot
+"pick a random time" by itself. So instead, we give it MULTIPLE fixed
+trigger times (one per option you want), and every time it wakes up,
+this script recalculates - using today's date as the random seed -
+which one of those times was "chosen" for today. Since the seed is the
+same for every trigger on the same day, every trigger independently
+computes the SAME answer. Only the trigger that matches actually takes
+screenshots; the rest exit immediately without doing anything.
+
+You should NOT need to edit this file except the CONFIG section below.
 """
 
 import os
@@ -20,7 +33,7 @@ from playwright.sync_api import sync_playwright
 # CONFIG - edit these
 # ---------------------------------------------------------------------------
 
-URL = "https://gardenhighschool.in/"
+URL = "https://example.com"
 
 # Each entry: ("label shown in logs", "cron string in UTC")
 # These MUST exactly match the cron entries in .github/workflows/screenshot.yml
@@ -274,7 +287,9 @@ def take_screenshots():
     if RUN_OCR:
         push_to_supabase(all_entries, today)
 
-    cleanup_old_screenshots()
+    # Auto-deletion of old screenshot folders is disabled — screenshots
+    # are kept forever. Call cleanup_old_screenshots() here again if you
+    # ever want retention limits back.
 
     log.info(f"Finished screenshot run for {today}")
 
