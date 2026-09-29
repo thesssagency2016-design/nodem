@@ -1,18 +1,5 @@
 """
-Daily Screenshot Bot - GitHub Actions edition
-===============================================
 
-This script is designed to be triggered by GitHub Actions on a schedule.
-GitHub Actions can only trigger jobs at FIXED times (in UTC) - it cannot
-"pick a random time" by itself. So instead, we give it MULTIPLE fixed
-trigger times (one per option you want), and every time it wakes up,
-this script recalculates - using today's date as the random seed -
-which one of those times was "chosen" for today. Since the seed is the
-same for every trigger on the same day, every trigger independently
-computes the SAME answer. Only the trigger that matches actually takes
-screenshots; the rest exit immediately without doing anything.
-
-You should NOT need to edit this file except the CONFIG section below.
 """
 
 import os
@@ -33,7 +20,7 @@ from playwright.sync_api import sync_playwright
 # CONFIG - edit these
 # ---------------------------------------------------------------------------
 
-URL = "https://example.com"
+URL = "https://gardenhighschool.in/"
 
 # Each entry: ("label shown in logs", "cron string in UTC")
 # These MUST exactly match the cron entries in .github/workflows/screenshot.yml
@@ -73,10 +60,35 @@ SUPABASE_TABLE = "birthday_list"
 # so the whole scan is searchable from a frontend later.
 SUPABASE_RAW_TABLE = "scan_text"
 
+# ntfy.sh topic to push start/success/failure notifications to.
+# Set via the NTFY_TOPIC env var (see .github/workflows/screenshot.yml).
+NTFY_SERVER = os.environ.get("NTFY_SERVER", "https://ntfy.sh")
+
 # ---------------------------------------------------------------------------
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 log = logging.getLogger("daily_screenshot")
+
+
+def notify(message: str, title: str = "Daily Screenshot", priority: str = "default", tags: str = ""):
+    """Push a notification to ntfy.sh. Silently does nothing if NTFY_TOPIC isn't set."""
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        log.warning("NTFY_TOPIC not set - skipping notification.")
+        return
+    try:
+        requests.post(
+            f"{NTFY_SERVER}/{topic}",
+            data=message.encode("utf-8"),
+            headers={
+                "Title": title,
+                "Priority": priority,
+                "Tags": tags,
+            },
+            timeout=10,
+        )
+    except Exception as e:
+        log.error(f"ntfy notification failed: {e}")
 
 
 def pick_todays_slot() -> tuple[str, str]:
@@ -248,8 +260,10 @@ def take_screenshots():
     day_dir.mkdir(parents=True, exist_ok=True)
 
     log.info(f"Starting screenshot run for {URL} -> {day_dir}")
+    notify(f"Starting today's scan for {today}.", title="Daily Screenshot - Started", tags="hourglass_flowing_sand")
 
     all_entries = []
+    failures = []
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -263,7 +277,13 @@ def take_screenshots():
         except Exception as e:
             log.error(f"Failed to load {URL}: {e}")
             browser.close()
-            return
+            notify(
+                f"Could not load {URL} for {today}'s scan: {e}",
+                title="Daily Screenshot - FAILED",
+                priority="urgent",
+                tags="x",
+            )
+            raise RuntimeError(f"Failed to load {URL}: {e}") from e
 
         for i in range(1, NUM_SHOTS + 1):
             filename = day_dir / f"shot_{i:02d}.png"
@@ -278,6 +298,7 @@ def take_screenshots():
                         push_raw_text(filename.name, shot_text, today)
             except Exception as e:
                 log.error(f"Screenshot {i} failed: {e}")
+                failures.append(f"shot_{i:02d}: {e}")
 
             if i < NUM_SHOTS:
                 time.sleep(INTERVAL_SECONDS)
@@ -293,6 +314,39 @@ def take_screenshots():
 
     log.info(f"Finished screenshot run for {today}")
 
+    if failures:
+        notify(
+            f"{today}'s scan finished with {len(failures)}/{NUM_SHOTS} screenshot(s) failed:\n"
+            + "\n".join(failures),
+            title="Daily Screenshot - Completed with errors",
+            priority="high",
+            tags="warning",
+        )
+    else:
+        notify(
+            f"{today}'s scan completed successfully. {NUM_SHOTS} screenshots taken and uploaded to Supabase.",
+            title="Daily Screenshot - Success",
+            priority="default",
+            tags="white_check_mark",
+        )
+
+
+def run_with_failure_notification():
+    """Run take_screenshots(), guaranteeing a failure notification (and a
+    non-zero exit so the GitHub Action shows red) for anything that slips
+    past the per-screenshot error handling inside take_screenshots()."""
+    try:
+        take_screenshots()
+    except Exception as e:
+        log.error(f"Unhandled error during screenshot run: {e}")
+        notify(
+            f"Today's scan crashed with an unexpected error: {e}",
+            title="Daily Screenshot - FAILED",
+            priority="urgent",
+            tags="x",
+        )
+        raise
+
 
 def main():
     # Manual runs (workflow_dispatch) always execute, for testing.
@@ -301,14 +355,14 @@ def main():
 
     if triggering_event == "workflow_dispatch":
         log.info("Manual run triggered - running immediately (ignoring random pick).")
-        take_screenshots()
+        run_with_failure_notification()
         return
 
     label, chosen_cron = pick_todays_slot()
 
     if triggering_cron == chosen_cron:
         log.info(f"This trigger ({triggering_cron}) matches today's chosen slot ({label}). Running.")
-        take_screenshots()
+        run_with_failure_notification()
     else:
         log.info(f"This trigger ({triggering_cron}) does not match today's chosen slot ({chosen_cron}). Skipping.")
 
