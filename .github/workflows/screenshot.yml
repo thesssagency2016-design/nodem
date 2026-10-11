@@ -2,21 +2,75 @@ name: Daily Screenshot
 
 on:
   schedule:
-    # These must exactly match the cron strings in daily_screenshot.py TIME_OPTIONS
-    - cron: "30 3 * * *"   # 09:00 IST
-    - cron: "0 8 * * *"    # 13:30 IST
-    - cron: "15 13 * * *"  # 18:45 IST
-    - cron: "45 15 * * *"  # 21:15 IST
-  workflow_dispatch: {}    # lets you trigger it manually from the Actions tab, for testing
+    # Fallback triggers (UTC). GitHub often runs scheduled jobs hours late and
+    # occasionally drops them, so there are three. The first one that fires does
+    # the work; the others see today's _COMPLETE.json marker and exit in seconds.
+    # Odd minutes on purpose - :00/:15/:30/:45 are the most delayed/dropped.
+    - cron: "47 2 * * *"    # ~08:17 IST
+    - cron: "19 7 * * *"    # ~12:49 IST
+    - cron: "41 12 * * *"   # ~18:11 IST
+  workflow_dispatch: {}      # manual run from the Actions tab - always runs
 
 permissions:
   contents: write
 
+# Never let two runs overlap (they would fight over the git push).
+concurrency:
+  group: daily-screenshot
+  cancel-in-progress: false
+
 jobs:
-  screenshot:
+  # ---- Step 1: is today's scan already done? (takes ~5 seconds) ----
+  check:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.decide.outputs.run }}
+      date: ${{ steps.decide.outputs.date }}
+    steps:
+      - name: Decide whether today's scan is still needed
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          REPO: ${{ github.repository }}
+          REF: ${{ github.ref_name }}
+        run: |
+          DATE=$(TZ=Asia/Kolkata date +%F)
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          echo "Scan date (IST): $DATE"
+
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            echo "Manual run - running regardless."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          CODE=$(curl -s -o /dev/null -w "%{http_code}" \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$REPO/contents/screenshots/$DATE/_COMPLETE.json?ref=$REF")
+          echo "Marker lookup returned HTTP $CODE"
+
+          if [ "$CODE" = "200" ]; then
+            echo "Today ($DATE) is already complete - nothing to do."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            # 404 = not done yet. Any other code (API hiccup): run anyway - re-runs are safe.
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  # ---- Step 2: the actual scan (only if needed) ----
+  screenshot:
+    needs: check
+    if: needs.check.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
     steps:
       - name: Check out repo
+        id: checkout
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -25,40 +79,71 @@ jobs:
           python-version: "3.11"
 
       - name: Install Tesseract OCR
-        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+        run: |
+          retry() { for i in 1 2 3; do "$@" && return 0; echo "attempt $i failed"; sleep 10; done; return 1; }
+          retry sudo apt-get update
+          retry sudo apt-get install -y tesseract-ocr
 
       - name: Install dependencies
         run: |
-          pip install playwright pytesseract pillow requests
-          playwright install --with-deps chromium
+          retry() { for i in 1 2 3; do "$@" && return 0; echo "attempt $i failed"; sleep 10; done; return 1; }
+          retry pip install playwright pytesseract pillow requests tzdata
+          retry playwright install --with-deps chromium
 
       - name: Run screenshot script
+        id: script
         env:
-          GITHUB_EVENT_NAME: ${{ github.event_name }}
-          GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python daily_screenshot.py
 
-      - name: Commit and push screenshots (if any were taken)
+      # Runs even if the script failed, so partial progress is never lost.
+      # The _COMPLETE.json marker only exists if the script fully succeeded.
+      - name: Commit and push screenshots
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        env:
+          SCAN_DATE: ${{ steps.script.outputs.scan_date || needs.check.outputs.date }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add screenshots/
-          git diff --staged --quiet || git commit -m "Add screenshots $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
+          if [ -d screenshots ]; then git add screenshots/; fi
+          if git diff --staged --quiet; then
+            echo "Nothing new to commit."
+            exit 0
+          fi
+          git commit -m "Add screenshots $SCAN_DATE ($(date -u +'%H:%M UTC'))"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Pushed."
+              exit 0
+            fi
+            echo "Push attempt $i failed - retrying..."
+            sleep $((i * 5))
+          done
+          echo "Could not push after 5 attempts" >&2
+          exit 1
 
-      # Catches failures BEFORE daily_screenshot.py even runs (checkout,
-      # Tesseract/dependency install, etc.) — daily_screenshot.py itself
-      # already sends its own start/success/failure notifications for
-      # anything that happens once it's running.
-      - name: Notify on infrastructure failure
+      - name: Notify success
+        if: success()
+        env:
+          SCAN_DATE: ${{ steps.script.outputs.scan_date || needs.check.outputs.date }}
+        run: |
+          curl -s \
+            -H "Title: Daily Screenshot - Success" \
+            -H "Tags: white_check_mark" \
+            -d "Scan for $SCAN_DATE complete: all screenshots committed and all OCR texts verified in Supabase." \
+            "https://ntfy.sh/$NTFY_TOPIC" || true
+
+      - name: Notify on failure
         if: failure()
         run: |
+          if [ -f .ntfy_failure_sent ]; then
+            echo "The script already sent a specific failure alert."
+            exit 0
+          fi
           curl -s \
             -H "Title: Daily Screenshot - Job Failed" \
             -H "Priority: urgent" \
             -H "Tags: x" \
-            -d "The screenshot workflow failed before/outside the Python script (e.g. checkout, dependency install, or git push). Check the Actions log." \
-            "https://ntfy.sh/${{ secrets.NTFY_TOPIC }}"
+            -d "The workflow failed outside the Python script (checkout, installs or git push). The next trigger will retry. Check the Actions log." \
+            "https://ntfy.sh/$NTFY_TOPIC" || true
