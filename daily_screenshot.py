@@ -54,6 +54,7 @@ SUPABASE_RAW_TABLE = "scan_text"   # full raw OCR text, one row per screenshot
 NTFY_SERVER = os.environ.get("NTFY_SERVER", "https://ntfy.sh")
 
 MARKER_NAME = "_COMPLETE.json"
+SOURCE_PREFIX = "sc-"  # page HTML is saved as sc-<date>.txt and uploaded to scan_text too
 FAILURE_FLAG = Path(".ntfy_failure_sent")  # tells the workflow we already alerted
 
 # ---------------------------------------------------------------------------
@@ -253,14 +254,19 @@ def take_screenshots():
     day_dir = OUTPUT_DIR / scan_date
     day_dir.mkdir(parents=True, exist_ok=True)
 
-    # A re-run must never leave a stale "complete" marker behind.
+    source_name = f"{SOURCE_PREFIX}{scan_date}.txt"
+    source_path = day_dir / source_name
+
+    # A re-run must never leave a stale "complete" marker or stale page source behind.
     (day_dir / MARKER_NAME).unlink(missing_ok=True)
+    source_path.unlink(missing_ok=True)
 
     log.info(f"Starting screenshot run for {URL} -> {day_dir}")
     notify(f"Starting scan for {scan_date}.", title="Daily Screenshot - Started", tags="hourglass_flowing_sand")
 
     problems: list[str] = []
     shots: dict[str, str] = {}  # filename -> OCR text
+    page_source: str | None = None  # full HTML of the page, captured before the screenshots
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -274,6 +280,23 @@ def take_screenshots():
                 lambda: page.goto(URL, timeout=PAGE_LOAD_TIMEOUT_MS, wait_until="load"),
                 f"loading {URL}", attempts=3, delay=5,
             )
+
+            # ---- Step 0: save the page's full HTML (rendered DOM, so slides that
+            # are filled in by JavaScript are included) BEFORE any screenshots. ----
+            try:
+                try:
+                    page.wait_for_load_state("networkidle", timeout=10_000)
+                except Exception:
+                    pass  # some sites never go fully idle - carry on after 10s
+                html = with_retries(lambda: page.content(), "reading page HTML", attempts=3, delay=2)
+                if not html or not html.strip():
+                    raise RuntimeError("page HTML was empty")
+                source_path.write_text(html, encoding="utf-8")
+                page_source = html
+                log.info(f"Saved page source ({len(html):,} chars) -> {source_path}")
+            except Exception as e:
+                log.error(f"Page source capture failed: {e}")
+                problems.append(f"page source: {e}")
 
             for i in range(1, NUM_SHOTS + 1):
                 filename = day_dir / f"shot_{i:02d}.png"
@@ -301,28 +324,35 @@ def take_screenshots():
     # them away rather than file them under the wrong day. The next trigger
     # will scan the new day from scratch.
     if scan_date_today() != scan_date:
-        for f in list(day_dir.glob("shot_*")):
+        for f in list(day_dir.glob("shot_*")) + list(day_dir.glob(f"{SOURCE_PREFIX}*")):
             f.unlink(missing_ok=True)
         raise RuntimeError(
-            f"Run crossed midnight IST while capturing {scan_date}; discarded its shots "
+            f"Run crossed midnight IST while capturing {scan_date}; discarded its shots and page source "
             f"instead of mislabeling them. The next trigger will scan the new day."
         )
 
     # ---- Upload to Supabase straight away (before the git commit) ----
+    # One batch: the OCR text of every screenshot + the page HTML (as sc-<date>.txt).
+    raw_rows: list[dict] = []
+    if RUN_OCR:
+        raw_rows += [
+            {"scan_date": scan_date, "shot_filename": name, "raw_text": text}
+            for name, text in shots.items()  # empty OCR text is stored too, so the count is always exact
+        ]
+    if page_source is not None:
+        raw_rows.append({"scan_date": scan_date, "shot_filename": source_name, "raw_text": page_source})
+    expected_rows = (NUM_SHOTS if RUN_OCR else 0) + 1  # OCR texts (if enabled) + the page source
+
     supabase_ok = 0
-    if RUN_OCR and shots:
+    if raw_rows:
         try:
-            raw_rows = [
-                {"scan_date": scan_date, "shot_filename": name, "raw_text": text}
-                for name, text in shots.items()  # empty OCR text is stored too, so the count is always exact
-            ]
             upsert_rows(SUPABASE_RAW_TABLE, raw_rows, "scan_date,shot_filename")
 
-            missing = set(shots) - stored_filenames(scan_date)
+            missing = {r["shot_filename"] for r in raw_rows} - stored_filenames(scan_date)
             if missing:
                 raise RuntimeError(f"verification failed, missing in Supabase: {sorted(missing)}")
-            supabase_ok = len(shots)
-            log.info(f"Verified {supabase_ok} OCR text(s) in Supabase for {scan_date}.")
+            supabase_ok = len(raw_rows)
+            log.info(f"Verified {supabase_ok} row(s) in Supabase for {scan_date}.")
         except Exception as e:
             log.error(f"Raw text upload failed: {e}")
             problems.append(f"raw text upload: {e}")
@@ -353,8 +383,8 @@ def take_screenshots():
     # ---- Decide: complete or not ----
     if len(shots) != NUM_SHOTS:
         problems.append(f"only {len(shots)}/{NUM_SHOTS} screenshots captured")
-    if RUN_OCR and supabase_ok != NUM_SHOTS:
-        problems.append(f"only {supabase_ok}/{NUM_SHOTS} OCR texts verified in Supabase")
+    if supabase_ok != expected_rows:
+        problems.append(f"only {supabase_ok}/{expected_rows} rows (OCR texts + page source) verified in Supabase")
 
     if problems:
         raise RuntimeError(f"{scan_date} scan incomplete: " + " | ".join(problems))
@@ -367,6 +397,7 @@ def take_screenshots():
                 "scan_date": scan_date,
                 "completed_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                 "screenshots": len(shots),
+                "page_source_file": source_name,
                 "supabase_scan_text_rows_verified": supabase_ok,
                 "parsed_entries": entry_count,
             },
