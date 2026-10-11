@@ -4,12 +4,13 @@
 
 import os
 import re
-import random
+import json
 import time
 import logging
 import shutil
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 import pytesseract
@@ -20,22 +21,16 @@ from playwright.sync_api import sync_playwright
 # CONFIG - edit these
 # ---------------------------------------------------------------------------
 
+# !!! PUT YOUR REAL SITE URL HERE (the script refuses to run on the placeholder) !!!
 URL = "https://gardenhighschool.in/"
-
-# Each entry: ("label shown in logs", "cron string in UTC")
-# These MUST exactly match the cron entries in .github/workflows/screenshot.yml
-# IST times shown in comments -> converted to UTC (IST = UTC+5:30)
-TIME_OPTIONS = [
-    ("09:00 IST", "30 3 * * *"),   # 09:00 IST -> 03:30 UTC
-    ("13:30 IST", "0 8 * * *"),    # 13:30 IST -> 08:00 UTC
-    ("18:45 IST", "15 13 * * *"),  # 18:45 IST -> 13:15 UTC
-    ("21:15 IST", "45 15 * * *"),  # 21:15 IST -> 15:45 UTC
-]
 
 NUM_SHOTS = 12
 INTERVAL_SECONDS = 3
 PAGE_LOAD_TIMEOUT_MS = 30_000
 OUTPUT_DIR = Path("screenshots")
+
+# A "day" is a calendar day in this timezone (matches your IST view of the repo).
+DAY_TIMEZONE = ZoneInfo("Asia/Kolkata")
 
 # Set to False if you only want the images, without OCR text extraction
 RUN_OCR = True
@@ -45,24 +40,21 @@ RUN_OCR = True
 DEVICE_SCALE_FACTOR = 2
 
 # How much to further enlarge the image just before OCR (helps small text).
-# Kept at 1 (off) since DEVICE_SCALE_FACTOR above already sharpens things up -
-# stacking both makes OCR much slower for little extra accuracy. Bump this
-# back to 2 only if text is still too small/blurry after testing.
 OCR_UPSCALE_FACTOR = 1
 
-# How many days of raw screenshots/text to keep in the repo before auto-deleting.
+# Only used if you ever call cleanup_old_screenshots() again (it is NOT called -
+# screenshots are kept forever).
 RETENTION_DAYS = 3
 
-# Supabase table to upsert extracted entries into (see supabase_setup.sql)
-SUPABASE_TABLE = "birthday_list"
+# Supabase tables
+SUPABASE_TABLE = "birthday_list"   # parsed name/class entries
+SUPABASE_RAW_TABLE = "scan_text"   # full raw OCR text, one row per screenshot
 
-# Supabase table to upsert full raw OCR text into, one row per screenshot,
-# so the whole scan is searchable from a frontend later.
-SUPABASE_RAW_TABLE = "scan_text"
-
-# ntfy.sh topic to push start/success/failure notifications to.
-# Set via the NTFY_TOPIC env var (see .github/workflows/screenshot.yml).
+# ntfy.sh server (topic comes from the NTFY_TOPIC env var)
 NTFY_SERVER = os.environ.get("NTFY_SERVER", "https://ntfy.sh")
+
+MARKER_NAME = "_COMPLETE.json"
+FAILURE_FLAG = Path(".ntfy_failure_sent")  # tells the workflow we already alerted
 
 # ---------------------------------------------------------------------------
 
@@ -70,8 +62,15 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(me
 log = logging.getLogger("daily_screenshot")
 
 
+def scan_date_today() -> str:
+    """Today's date in IST, read from the clock at the moment it's called.
+    The site switches to the new day's content at midnight IST, so the date
+    label must be taken at capture time (not earlier in the workflow)."""
+    return datetime.now(DAY_TIMEZONE).strftime("%Y-%m-%d")
+
+
 def notify(message: str, title: str = "Daily Screenshot", priority: str = "default", tags: str = ""):
-    """Push a notification to ntfy.sh. Silently does nothing if NTFY_TOPIC isn't set."""
+    """Push a notification to ntfy.sh. Never raises; does nothing if NTFY_TOPIC isn't set."""
     topic = os.environ.get("NTFY_TOPIC")
     if not topic:
         log.warning("NTFY_TOPIC not set - skipping notification.")
@@ -80,58 +79,55 @@ def notify(message: str, title: str = "Daily Screenshot", priority: str = "defau
         requests.post(
             f"{NTFY_SERVER}/{topic}",
             data=message.encode("utf-8"),
-            headers={
-                "Title": title,
-                "Priority": priority,
-                "Tags": tags,
-            },
+            headers={"Title": title, "Priority": priority, "Tags": tags},
             timeout=10,
         )
     except Exception as e:
         log.error(f"ntfy notification failed: {e}")
 
 
-def pick_todays_slot() -> tuple[str, str]:
-    """Deterministically pick today's slot using the date as the random seed."""
-    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    rng = random.Random(today_str)  # seeded RNG, same result for everyone today
-    chosen = rng.choice(TIME_OPTIONS)
-    log.info(f"Today ({today_str}) the chosen slot is: {chosen[0]} (cron: {chosen[1]})")
-    return chosen
+def with_retries(fn, what: str, attempts: int = 3, delay: float = 3.0):
+    """Call fn(); on exception retry with growing delay; raise after the last attempt."""
+    last = None
+    for n in range(1, attempts + 1):
+        try:
+            return fn()
+        except Exception as e:
+            last = e
+            log.warning(f"{what} failed (attempt {n}/{attempts}): {e}")
+            if n < attempts:
+                time.sleep(delay * n)
+    raise RuntimeError(f"{what} failed after {attempts} attempts: {last}") from last
 
 
-def extract_text(image_path: Path) -> Path:
-    """Run OCR (Tesseract) on the image and save the extracted text next to it."""
+# ----------------------------- OCR / parsing -------------------------------
+
+def extract_text(image_path: Path) -> str:
+    """Run OCR (Tesseract) on the image, save the text next to it, and return it.
+    Raises on failure (the caller retries)."""
     text_path = image_path.with_suffix(".txt")
-    try:
-        img = Image.open(image_path)
+    img = Image.open(image_path)
 
-        # Upscale further, since small text benefits a lot from more pixels
-        if OCR_UPSCALE_FACTOR != 1:
-            new_size = (img.width * OCR_UPSCALE_FACTOR, img.height * OCR_UPSCALE_FACTOR)
-            img = img.resize(new_size, Image.LANCZOS)
+    if OCR_UPSCALE_FACTOR != 1:
+        new_size = (img.width * OCR_UPSCALE_FACTOR, img.height * OCR_UPSCALE_FACTOR)
+        img = img.resize(new_size, Image.LANCZOS)
 
-        # Grayscale + auto-contrast: makes faint/small text stand out more
-        img = ImageOps.grayscale(img)
-        img = ImageOps.autocontrast(img)
+    # Grayscale + auto-contrast: makes faint/small text stand out more
+    img = ImageOps.grayscale(img)
+    img = ImageOps.autocontrast(img)
 
-        # psm 11 = "sparse text": better for scattered short labels/captions
-        # (like names under thumbnails) than the default full-page mode.
-        text = pytesseract.image_to_string(img, config="--psm 11")
-        text_path.write_text(text, encoding="utf-8")
-        log.info(f"Saved OCR text -> {text_path}")
-    except Exception as e:
-        log.error(f"OCR failed for {image_path}: {e}")
-    return text_path
+    # psm 11 = "sparse text": better for scattered short labels/captions
+    text = pytesseract.image_to_string(img, config="--psm 11")
+    text_path.write_text(text, encoding="utf-8")
+    log.info(f"Saved OCR text -> {text_path}")
+    return text
 
 
 def parse_name_class_pairs(text: str) -> list[dict]:
     """
     Generic extractor: finds lines that look like "Class - <something>"
     and treats the nearest preceding non-empty line as the person's name.
-    Works for any list styled like "NAME" / "Class - X-Y", such as the
-    birthday carousel. Tune the regex below if your real site's wording
-    differs (e.g. "Grade" instead of "Class").
+    Tune the regex below if your real site's wording differs.
     """
     lines = [l.strip() for l in text.splitlines()]
     class_pattern = re.compile(r"class\s*-\s*([A-Za-z0-9\-]+)", re.IGNORECASE)
@@ -157,214 +153,252 @@ def parse_name_class_pairs(text: str) -> list[dict]:
     return results
 
 
-def push_to_supabase(entries: list[dict], scan_date: str):
-    """Upsert extracted entries into Supabase, skipping duplicates for the same date+name."""
+# ------------------------------- Supabase ----------------------------------
+
+def _supabase_cfg() -> tuple[str, str]:
     url = os.environ.get("SUPABASE_URL")
     key = os.environ.get("SUPABASE_SERVICE_KEY")
-
     if not url or not key:
-        log.warning("SUPABASE_URL or SUPABASE_SERVICE_KEY not set - skipping Supabase upload.")
-        return
+        raise RuntimeError("SUPABASE_URL / SUPABASE_SERVICE_KEY are not set")
+    return url.rstrip("/"), key
 
-    # de-duplicate within today's batch itself (same name may appear on several shots)
+
+def _auth_headers(key: str) -> dict:
+    return {"apikey": key, "Authorization": f"Bearer {key}"}
+
+
+def upsert_rows(table: str, rows: list[dict], on_conflict: str):
+    """Batch upsert with retries. on_conflict MUST name the unique columns, or
+    PostgREST rejects same-day re-runs with a 409 instead of merging."""
+    url, key = _supabase_cfg()
+
+    def _do():
+        resp = requests.post(
+            f"{url}/rest/v1/{table}",
+            params={"on_conflict": on_conflict},
+            headers={
+                **_auth_headers(key),
+                "Content-Type": "application/json",
+                "Prefer": "resolution=merge-duplicates,return=minimal",
+            },
+            json=rows,
+            timeout=60,
+        )
+        if resp.status_code not in (200, 201, 204):
+            raise RuntimeError(f"HTTP {resp.status_code}: {resp.text[:300]}")
+
+    with_retries(_do, f"Supabase upsert into {table}", attempts=4, delay=3)
+    log.info(f"Upserted {len(rows)} row(s) into {table}.")
+
+
+def stored_filenames(scan_date: str) -> set[str]:
+    """Read back which screenshots of this date are in scan_text."""
+    url, key = _supabase_cfg()
+
+    def _do():
+        resp = requests.get(
+            f"{url}/rest/v1/{SUPABASE_RAW_TABLE}",
+            params={"scan_date": f"eq.{scan_date}", "select": "shot_filename"},
+            headers=_auth_headers(key),
+            timeout=30,
+        )
+        if resp.status_code != 200:
+            raise RuntimeError(f"HTTP {resp.status_code}: {resp.text[:300]}")
+        return {r["shot_filename"] for r in resp.json()}
+
+    return with_retries(_do, "Supabase verification read", attempts=3, delay=2)
+
+
+def build_entry_rows(entries: list[dict], scan_date: str) -> list[dict]:
     unique = {}
     for e in entries:
-        unique[(scan_date, e["name"].lower())] = {
+        unique[e["name"].lower()] = {
             "scan_date": scan_date,
             "name": e["name"],
             "class_section": e["class_section"],
         }
-    rows = list(unique.values())
-
-    if not rows:
-        log.info("No name/class entries found today - nothing to push to Supabase.")
-        return
-
-    endpoint = f"{url}/rest/v1/{SUPABASE_TABLE}"
-    headers = {
-        "apikey": key,
-        "Authorization": f"Bearer {key}",
-        "Content-Type": "application/json",
-        "Prefer": "resolution=merge-duplicates",  # upsert on the unique(scan_date, name) constraint
-    }
-
-    try:
-        resp = requests.post(endpoint, headers=headers, json=rows, timeout=30)
-        if resp.status_code in (200, 201):
-            log.info(f"Pushed {len(rows)} entries to Supabase.")
-        else:
-            log.error(f"Supabase push failed ({resp.status_code}): {resp.text}")
-    except Exception as e:
-        log.error(f"Supabase push error: {e}")
+    return list(unique.values())
 
 
-def push_raw_text(shot_filename: str, raw_text: str, scan_date: str):
-    """Upsert the full raw OCR text for one screenshot into Supabase, for later full-text search."""
-    url = os.environ.get("SUPABASE_URL")
-    key = os.environ.get("SUPABASE_SERVICE_KEY")
-
-    if not url or not key:
-        log.warning("SUPABASE_URL or SUPABASE_SERVICE_KEY not set - skipping raw text upload.")
-        return
-
-    if not raw_text.strip():
-        log.info(f"No OCR text for {shot_filename} - skipping raw text upload.")
-        return
-
-    endpoint = f"{url}/rest/v1/{SUPABASE_RAW_TABLE}"
-    headers = {
-        "apikey": key,
-        "Authorization": f"Bearer {key}",
-        "Content-Type": "application/json",
-        "Prefer": "resolution=merge-duplicates",  # upsert on unique(scan_date, shot_filename)
-    }
-    row = {
-        "scan_date": scan_date,
-        "shot_filename": shot_filename,
-        "raw_text": raw_text,
-    }
-
-    try:
-        resp = requests.post(endpoint, headers=headers, json=[row], timeout=30)
-        if resp.status_code in (200, 201):
-            log.info(f"Pushed raw text for {shot_filename} to Supabase.")
-        else:
-            log.error(f"Supabase raw text push failed ({resp.status_code}): {resp.text}")
-    except Exception as e:
-        log.error(f"Supabase raw text push error: {e}")
-
+# -------------------------------- Cleanup ----------------------------------
 
 def cleanup_old_screenshots():
-    """Delete date-folders under OUTPUT_DIR older than RETENTION_DAYS."""
+    """(Unused - screenshots are kept forever.) Delete date-folders older than RETENTION_DAYS."""
     if not OUTPUT_DIR.exists():
         return
-
-    cutoff = datetime.now(timezone.utc).date() - timedelta(days=RETENTION_DAYS)
-
+    cutoff = datetime.now(DAY_TIMEZONE).date() - timedelta(days=RETENTION_DAYS)
     for folder in OUTPUT_DIR.iterdir():
         if not folder.is_dir():
             continue
         try:
             folder_date = datetime.strptime(folder.name, "%Y-%m-%d").date()
         except ValueError:
-            continue  # not a date-named folder, skip
-
+            continue
         if folder_date < cutoff:
             shutil.rmtree(folder)
             log.info(f"Deleted old screenshot folder: {folder}")
 
 
+# --------------------------------- Main run --------------------------------
+
 def take_screenshots():
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    day_dir = OUTPUT_DIR / today
+    if URL.rstrip("/") == "https://example.com":
+        raise RuntimeError("URL in daily_screenshot.py is still the placeholder - set your real site URL.")
+
+    scan_date = scan_date_today()
+    gh_out = os.environ.get("GITHUB_OUTPUT")
+    if gh_out:
+        with open(gh_out, "a", encoding="utf-8") as f:
+            f.write(f"scan_date={scan_date}\n")
+    day_dir = OUTPUT_DIR / scan_date
     day_dir.mkdir(parents=True, exist_ok=True)
 
-    log.info(f"Starting screenshot run for {URL} -> {day_dir}")
-    notify(f"Starting today's scan for {today}.", title="Daily Screenshot - Started", tags="hourglass_flowing_sand")
+    # A re-run must never leave a stale "complete" marker behind.
+    (day_dir / MARKER_NAME).unlink(missing_ok=True)
 
-    all_entries = []
-    failures = []
+    log.info(f"Starting screenshot run for {URL} -> {day_dir}")
+    notify(f"Starting scan for {scan_date}.", title="Daily Screenshot - Started", tags="hourglass_flowing_sand")
+
+    problems: list[str] = []
+    shots: dict[str, str] = {}  # filename -> OCR text
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        page = browser.new_page(
-            viewport={"width": 1920, "height": 1080},
-            device_scale_factor=DEVICE_SCALE_FACTOR,
-        )
-
         try:
-            page.goto(URL, timeout=PAGE_LOAD_TIMEOUT_MS, wait_until="load")
-        except Exception as e:
-            log.error(f"Failed to load {URL}: {e}")
-            browser.close()
-            notify(
-                f"Could not load {URL} for {today}'s scan: {e}",
-                title="Daily Screenshot - FAILED",
-                priority="urgent",
-                tags="x",
+            page = browser.new_page(
+                viewport={"width": 1920, "height": 1080},
+                device_scale_factor=DEVICE_SCALE_FACTOR,
             )
-            raise RuntimeError(f"Failed to load {URL}: {e}") from e
 
-        for i in range(1, NUM_SHOTS + 1):
-            filename = day_dir / f"shot_{i:02d}.png"
-            try:
-                page.screenshot(path=str(filename), full_page=True)
-                log.info(f"Saved {filename}")
-                if RUN_OCR:
-                    text_path = extract_text(filename)
-                    if text_path.exists():
-                        shot_text = text_path.read_text(encoding="utf-8")
-                        all_entries.extend(parse_name_class_pairs(shot_text))
-                        push_raw_text(filename.name, shot_text, today)
-            except Exception as e:
-                log.error(f"Screenshot {i} failed: {e}")
-                failures.append(f"shot_{i:02d}: {e}")
+            with_retries(
+                lambda: page.goto(URL, timeout=PAGE_LOAD_TIMEOUT_MS, wait_until="load"),
+                f"loading {URL}", attempts=3, delay=5,
+            )
 
-            if i < NUM_SHOTS:
-                time.sleep(INTERVAL_SECONDS)
+            for i in range(1, NUM_SHOTS + 1):
+                filename = day_dir / f"shot_{i:02d}.png"
+                try:
+                    with_retries(
+                        lambda: page.screenshot(path=str(filename), full_page=True),
+                        f"screenshot {i}", attempts=3, delay=2,
+                    )
+                    log.info(f"Saved {filename}")
+                    text = ""
+                    if RUN_OCR:
+                        text = with_retries(lambda: extract_text(filename), f"OCR of shot {i}", attempts=2, delay=2)
+                    shots[filename.name] = text
+                except Exception as e:
+                    log.error(f"Shot {i} failed: {e}")
+                    problems.append(f"shot_{i:02d}: {e}")
 
-        browser.close()
+                if i < NUM_SHOTS:
+                    time.sleep(INTERVAL_SECONDS)
+        finally:
+            browser.close()
 
-    if RUN_OCR:
-        push_to_supabase(all_entries, today)
-
-    # Auto-deletion of old screenshot folders is disabled — screenshots
-    # are kept forever. Call cleanup_old_screenshots() here again if you
-    # ever want retention limits back.
-
-    log.info(f"Finished screenshot run for {today}")
-
-    if failures:
-        notify(
-            f"{today}'s scan finished with {len(failures)}/{NUM_SHOTS} screenshot(s) failed:\n"
-            + "\n".join(failures),
-            title="Daily Screenshot - Completed with errors",
-            priority="high",
-            tags="warning",
+    # ---- Midnight guard: the site flips to the next day's content at 00:00 IST.
+    # If that happened mid-run, these shots may not belong to scan_date, so throw
+    # them away rather than file them under the wrong day. The next trigger
+    # will scan the new day from scratch.
+    if scan_date_today() != scan_date:
+        for f in list(day_dir.glob("shot_*")):
+            f.unlink(missing_ok=True)
+        raise RuntimeError(
+            f"Run crossed midnight IST while capturing {scan_date}; discarded its shots "
+            f"instead of mislabeling them. The next trigger will scan the new day."
         )
-    else:
-        notify(
-            f"{today}'s scan completed successfully. {NUM_SHOTS} screenshots taken and uploaded to Supabase.",
-            title="Daily Screenshot - Success",
-            priority="default",
-            tags="white_check_mark",
-        )
+
+    # ---- Upload to Supabase straight away (before the git commit) ----
+    supabase_ok = 0
+    if RUN_OCR and shots:
+        try:
+            raw_rows = [
+                {"scan_date": scan_date, "shot_filename": name, "raw_text": text}
+                for name, text in shots.items()  # empty OCR text is stored too, so the count is always exact
+            ]
+            upsert_rows(SUPABASE_RAW_TABLE, raw_rows, "scan_date,shot_filename")
+
+            missing = set(shots) - stored_filenames(scan_date)
+            if missing:
+                raise RuntimeError(f"verification failed, missing in Supabase: {sorted(missing)}")
+            supabase_ok = len(shots)
+            log.info(f"Verified {supabase_ok} OCR text(s) in Supabase for {scan_date}.")
+        except Exception as e:
+            log.error(f"Raw text upload failed: {e}")
+            problems.append(f"raw text upload: {e}")
+
+    # Parsed entries are secondary (the raw text is the source of truth and the
+    # table can be rebuilt from it), so a failure here warns loudly but does not
+    # block the day from completing.
+    entry_count = 0
+    if RUN_OCR and shots:
+        try:
+            all_entries = []
+            for text in shots.values():
+                all_entries.extend(parse_name_class_pairs(text))
+            entry_rows = build_entry_rows(all_entries, scan_date)
+            entry_count = len(entry_rows)
+            if entry_rows:
+                upsert_rows(SUPABASE_TABLE, entry_rows, "scan_date,name")
+            else:
+                log.info("No name/class entries found today - nothing to push to birthday_list.")
+        except Exception as e:
+            log.error(f"birthday_list upload failed: {e}")
+            notify(
+                f"{scan_date}: parsed entries failed to upload to {SUPABASE_TABLE} ({e}). "
+                f"Raw OCR text is safe in {SUPABASE_RAW_TABLE}.",
+                title="Daily Screenshot - Warning", priority="high", tags="warning",
+            )
+
+    # ---- Decide: complete or not ----
+    if len(shots) != NUM_SHOTS:
+        problems.append(f"only {len(shots)}/{NUM_SHOTS} screenshots captured")
+    if RUN_OCR and supabase_ok != NUM_SHOTS:
+        problems.append(f"only {supabase_ok}/{NUM_SHOTS} OCR texts verified in Supabase")
+
+    if problems:
+        raise RuntimeError(f"{scan_date} scan incomplete: " + " | ".join(problems))
+
+    # Written LAST - the workflow commits it with the screenshots, and later
+    # triggers use its presence to know today is done.
+    (day_dir / MARKER_NAME).write_text(
+        json.dumps(
+            {
+                "scan_date": scan_date,
+                "completed_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                "screenshots": len(shots),
+                "supabase_scan_text_rows_verified": supabase_ok,
+                "parsed_entries": entry_count,
+            },
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    log.info(f"Finished screenshot run for {scan_date} - marked complete.")
 
 
 def run_with_failure_notification():
-    """Run take_screenshots(), guaranteeing a failure notification (and a
-    non-zero exit so the GitHub Action shows red) for anything that slips
-    past the per-screenshot error handling inside take_screenshots()."""
+    """Run the scan; on ANY failure send one specific ntfy alert and exit non-zero
+    so the Action goes red and the next fallback trigger retries the day."""
     try:
         take_screenshots()
     except Exception as e:
-        log.error(f"Unhandled error during screenshot run: {e}")
+        log.error(f"Run failed: {e}")
         notify(
-            f"Today's scan crashed with an unexpected error: {e}",
+            f"{e}\n\nThe next scheduled trigger will retry today automatically.",
             title="Daily Screenshot - FAILED",
             priority="urgent",
             tags="x",
         )
+        try:
+            FAILURE_FLAG.write_text(str(e), encoding="utf-8")
+        except Exception:
+            pass
         raise
 
 
 def main():
-    # Manual runs (workflow_dispatch) always execute, for testing.
-    triggering_event = os.environ.get("GITHUB_EVENT_NAME", "")
-    triggering_cron = os.environ.get("GITHUB_EVENT_SCHEDULE", "")
-
-    if triggering_event == "workflow_dispatch":
-        log.info("Manual run triggered - running immediately (ignoring random pick).")
-        run_with_failure_notification()
-        return
-
-    label, chosen_cron = pick_todays_slot()
-
-    if triggering_cron == chosen_cron:
-        log.info(f"This trigger ({triggering_cron}) matches today's chosen slot ({label}). Running.")
-        run_with_failure_notification()
-    else:
-        log.info(f"This trigger ({triggering_cron}) does not match today's chosen slot ({chosen_cron}). Skipping.")
+    run_with_failure_notification()
 
 
 if __name__ == "__main__":
