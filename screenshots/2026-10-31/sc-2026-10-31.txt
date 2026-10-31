@@ -1,0 +1,1902 @@
+<!DOCTYPE html><html lang="en-US"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garden High School</title>
+<meta name="robots" content="max-image-preview:large">
+<link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+<link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+<link rel="alternate" type="application/rss+xml" title="Garden High School » Feed" href="https://gardenhighschool.in/feed/">
+<link rel="alternate" type="application/rss+xml" title="Garden High School » Comments Feed" href="https://gardenhighschool.in/comments/feed/">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://gardenhighschool.in/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgardenhighschool.in%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://gardenhighschool.in/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgardenhighschool.in%2F&amp;format=xml">
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<link rel="stylesheet" id="twenty-twenty-one-custom-color-overrides-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/custom-color-overrides.css?ver=7.1.4" media="all">
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #FFFFFF;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--dark-gray: #28303D;--wp--preset--color--gray: #39414D;--wp--preset--color--green: #D1E4DD;--wp--preset--color--blue: #D1DFE4;--wp--preset--color--purple: #D1D1E4;--wp--preset--color--red: #E4D1D1;--wp--preset--color--orange: #E4DAD1;--wp--preset--color--yellow: #EEEADD;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--gradient--purple-to-yellow: linear-gradient(160deg, #D1D1E4 0%, #EEEADD 100%);--wp--preset--gradient--yellow-to-purple: linear-gradient(160deg, #EEEADD 0%, #D1D1E4 100%);--wp--preset--gradient--green-to-yellow: linear-gradient(160deg, #D1E4DD 0%, #EEEADD 100%);--wp--preset--gradient--yellow-to-green: linear-gradient(160deg, #EEEADD 0%, #D1E4DD 100%);--wp--preset--gradient--red-to-yellow: linear-gradient(160deg, #E4D1D1 0%, #EEEADD 100%);--wp--preset--gradient--yellow-to-red: linear-gradient(160deg, #EEEADD 0%, #E4D1D1 100%);--wp--preset--gradient--purple-to-red: linear-gradient(160deg, #D1D1E4 0%, #E4D1D1 100%);--wp--preset--gradient--red-to-purple: linear-gradient(160deg, #E4D1D1 0%, #D1D1E4 100%);--wp--preset--font-size--small: 18px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 24px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--extra-small: 16px;--wp--preset--font-size--normal: 20px;--wp--preset--font-size--extra-large: 40px;--wp--preset--font-size--huge: 96px;--wp--preset--font-size--gigantic: 144px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-dark-gray-color{color: var(--wp--preset--color--dark-gray) !important;}.has-gray-color{color: var(--wp--preset--color--gray) !important;}.has-green-color{color: var(--wp--preset--color--green) !important;}.has-blue-color{color: var(--wp--preset--color--blue) !important;}.has-purple-color{color: var(--wp--preset--color--purple) !important;}.has-red-color{color: var(--wp--preset--color--red) !important;}.has-orange-color{color: var(--wp--preset--color--orange) !important;}.has-yellow-color{color: var(--wp--preset--color--yellow) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-dark-gray-background-color{background-color: var(--wp--preset--color--dark-gray) !important;}.has-gray-background-color{background-color: var(--wp--preset--color--gray) !important;}.has-green-background-color{background-color: var(--wp--preset--color--green) !important;}.has-blue-background-color{background-color: var(--wp--preset--color--blue) !important;}.has-purple-background-color{background-color: var(--wp--preset--color--purple) !important;}.has-red-background-color{background-color: var(--wp--preset--color--red) !important;}.has-orange-background-color{background-color: var(--wp--preset--color--orange) !important;}.has-yellow-background-color{background-color: var(--wp--preset--color--yellow) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-dark-gray-border-color{border-color: var(--wp--preset--color--dark-gray) !important;}.has-gray-border-color{border-color: var(--wp--preset--color--gray) !important;}.has-green-border-color{border-color: var(--wp--preset--color--green) !important;}.has-blue-border-color{border-color: var(--wp--preset--color--blue) !important;}.has-purple-border-color{border-color: var(--wp--preset--color--purple) !important;}.has-red-border-color{border-color: var(--wp--preset--color--red) !important;}.has-orange-border-color{border-color: var(--wp--preset--color--orange) !important;}.has-yellow-border-color{border-color: var(--wp--preset--color--yellow) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-purple-to-yellow-gradient-background{background: var(--wp--preset--gradient--purple-to-yellow) !important;}.has-yellow-to-purple-gradient-background{background: var(--wp--preset--gradient--yellow-to-purple) !important;}.has-green-to-yellow-gradient-background{background: var(--wp--preset--gradient--green-to-yellow) !important;}.has-yellow-to-green-gradient-background{background: var(--wp--preset--gradient--yellow-to-green) !important;}.has-red-to-yellow-gradient-background{background: var(--wp--preset--gradient--red-to-yellow) !important;}.has-yellow-to-red-gradient-background{background: var(--wp--preset--gradient--yellow-to-red) !important;}.has-purple-to-red-gradient-background{background: var(--wp--preset--gradient--purple-to-red) !important;}.has-red-to-purple-gradient-background{background: var(--wp--preset--gradient--red-to-purple) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-extra-small-font-size{font-size: var(--wp--preset--font-size--extra-small) !important;}.has-normal-font-size{font-size: var(--wp--preset--font-size--normal) !important;}.has-extra-large-font-size{font-size: var(--wp--preset--font-size--extra-large) !important;}.has-huge-font-size{font-size: var(--wp--preset--font-size--huge) !important;}.has-gigantic-font-size{font-size: var(--wp--preset--font-size--gigantic) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel="stylesheet" id="contact-form-7-css" href="https://gardenhighschool.in/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5" media="all">
+<link rel="stylesheet" id="wpcf7-redirect-script-frontend-css" href="https://gardenhighschool.in/wp-content/plugins/wpcf7-redirect/build/assets/frontend-script.css?ver=2c532d7e2be36f6af233" media="all">
+<link rel="stylesheet" id="twenty-twenty-one-style-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/style.css?ver=7.1.4" media="all">
+<link rel="stylesheet" id="twenty-twenty-one-print-style-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/print.css?ver=7.1.4" media="print">
+<link rel="stylesheet" id="fontawesome_cdn-css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css?ver=7.0.1" media="all">
+<link rel="stylesheet" id="bootstrap_min-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/bootstrap.min.css?ver=20201216" media="all">
+<link rel="stylesheet" id="animate-style-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/animations.css?ver=20201217" media="all">
+<link rel="stylesheet" id="slick_min-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/slick.min.css?ver=20201212" media="all">
+<link rel="stylesheet" id="slick_theme-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/slick-theme.css?ver=20201216" media="all">
+<link rel="stylesheet" id="fancybox-css" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css?ver=3.5.7" media="all">
+<link rel="stylesheet" id="common_main-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/common.css?ver=20311224" media="all">
+<link rel="stylesheet" id="header_main-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/header.css?ver=2031424" media="all">
+<link rel="stylesheet" id="footer_main-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/footer.css?ver=20311224" media="all">
+<link rel="stylesheet" id="style_main-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/style.css?ver=1359363507" media="all">
+<link rel="stylesheet" id="responsive-css" href="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/css/responsive.css?ver=1520128482" media="all">
+<script id="jquery-core-js" src="https://gardenhighschool.in/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://gardenhighschool.in/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="twenty-twenty-one-ie11-polyfills-js-after">
+( Element.prototype.matches && Element.prototype.closest && window.NodeList && NodeList.prototype.forEach ) || document.write( '<\u0073cript src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/polyfills.js"></scr' + 'ipt>' );
+//# sourceURL=twenty-twenty-one-ie11-polyfills-js-after
+</script>
+<script data-wp-strategy="defer" defer="" id="twenty-twenty-one-primary-navigation-script-js" src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/primary-navigation.js?ver=7.1.4"></script>
+<link rel="https://api.w.org/" href="https://gardenhighschool.in/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://gardenhighschool.in/wp-json/wp/v2/pages/100"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://gardenhighschool.in/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 7.1.4">
+<link rel="canonical" href="https://gardenhighschool.in/">
+<link rel="shortlink" href="https://gardenhighschool.in/">
+<link rel="icon" href="https://gardenhighschool.in/wp-content/uploads/2026/02/favicon.png" sizes="32x32">
+<link rel="icon" href="https://gardenhighschool.in/wp-content/uploads/2026/02/favicon.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://gardenhighschool.in/wp-content/uploads/2026/02/favicon.png">
+<meta name="msapplication-TileImage" content="https://gardenhighschool.in/wp-content/uploads/2026/02/favicon.png">
+<script src="https://gardenhighschool.in/wp-includes/js/wp-emoji-release.min.js?ver=7.1.4" defer=""></script></head>
+
+<body class="home wp-singular page-template page-template-templates page-template-template-main page-template-templatestemplate-main-php page page-id-100 wp-custom-logo wp-embed-responsive wp-theme-ghstheme is-light-theme singular has-main-navigation no-widgets modula-best-grid-gallery">
+    
+    <header class="site-header">
+        <!-- Logo Panel (Not Sticky) -->
+        <div class="logo-panel">
+            <div class="container-fluid">
+                <div class="row align-items-center">
+                    <div class="col-md-6 col-8">
+                        <div class="site-logo">
+                            <a href="https://gardenhighschool.in/"><img src="https://gardenhighschool.in/wp-content/uploads/2026/06/logo-ghs.png" alt="Garden High School"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-4">
+                        <div class="header-right-info">
+                            <div class="top-info-lgoo">
+                                <a href="https://skgf.in/" target="_blank"><img src="https://gardenhighschool.in/wp-content/uploads/2026/02/skgfLOGO.jpg"></a>                            </div>
+                            <div class="top-info-text">
+                                 <h6 class="top-info-text">Our Group Websites</h6>
+                                <ul>
+<li><a href="https://ghsiiser.in/" target="_blank">Garden High School Kalyani</a></li>
+<li><a href="https://skgf.in/" target="_blank">Satikanta Guha Foundation</a></li>
+</ul>                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sticky Navigation Bar -->
+        <nav class="sticky-nav">
+            <div class="container-fluid">
+                <div class="nav-flex-container">
+                    <div class="nav-left">
+                        <div class="menu-toggle-container">
+                            <button id="full-menu-toggle" class="menu-btn">
+                                <span class="hamburger-icon">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </span>
+                                <span class="menu-label">MENU</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="nav-right">
+                        <div class="header-actions">
+                            <!-- Search Box -->
+                            <div class="header-search-container">
+                                <div class="search-box">
+                                    <form role="search" method="get" class="search-form" action="https://gardenhighschool.in/">
+                                        <input type="search" class="search-input" placeholder="Search..." name="s">
+                                        <button type="button" class="search-trigger">
+                                            <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/search-icon.png" alt="Search">
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+
+                            <!-- Social Icons -->
+                            <div class="header-social">
+                                                                <ul class="social-list">
+                                                                        <li>
+                                        <a href="https://www.youtube.com/c/GardenHighSchoolKolkata" target="_blank">
+                                            <i class="fa fa-youtube-play"></i>
+                                        </a>
+                                    </li>
+                                                                        <li>
+                                        <a href="https://www.facebook.com/GardenHighSchool" target="_blank">
+                                            <i class="fa fa-facebook"></i>
+                                        </a>
+                                    </li>
+                                                                        <li>
+                                        <a href="https://www.instagram.com/garden_high_school/" target="_blank">
+                                            <i class="fa fa-instagram"></i>
+                                        </a>
+                                    </li>
+                                                                    </ul>
+                                                            </div>
+
+                            <!-- Admission Button -->
+                            <div class="header-cta">
+                                <a href="https://gardenhighschool.in/admissions/" class="btn-solid btn-admission">Admission</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Full Screen Menu Overlay -->
+    <div id="full-screen-menu" class="menu-overlay">
+        <div class="overlay-close">
+            <button id="menu-close-btn">×</button>
+        </div>
+        <!-- Split layout: left = navy, right = white -->
+        <div class="overlay-inner">
+            <!-- LEFT PANEL: Primary Color Background -->
+            <div class="overlay-left-panel">
+                <div class="overlay-left-inner">
+                    <h2 class="overlay-section-title">MAIN NAVIGATION</h2>
+                    <ul id="menu-primary-menu" class="main-full-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-100 current_page_item overlay-menu-item"><a class="active" href="https://gardenhighschool.in/"><span class="menu-icon"><img src="https://gardenhighschool.in/wp-content/uploads/2026/03/icon-home.png" alt="Home"></span><div class="menu-text-wrap"><span class="menu-title">Home</span><span class="menu-desc">Welcome to our institution’s official website, your gateway to academics, achievements, and campus life. Explore the latest updates and highlights.</span></div></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page overlay-menu-item"><a class="" href="https://gardenhighschool.in/about-us/"><span class="menu-icon"><img src="https://gardenhighschool.in/wp-content/uploads/2026/03/icon-about.png" alt="About Us"></span><div class="menu-text-wrap"><span class="menu-title">About Us</span><span class="menu-desc">Learn about the institution’s vision, values, and legacy of educational distinction. Discover the principles that shape our identity and mission.</span></div></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page overlay-menu-item"><a class="" href="https://gardenhighschool.in/the-campus/"><span class="menu-icon"><img src="https://gardenhighschool.in/wp-content/uploads/2026/03/icon-campus.png" alt="The Campus"></span><div class="menu-text-wrap"><span class="menu-title">The Campus</span><span class="menu-desc">Experience a vibrant and inspiring campus environment designed to support learning and development. Discover the spaces, facilities, and atmosphere that make our campus unique.</span></div></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page overlay-menu-item"><a class="" href="https://gardenhighschool.in/academic-history/"><span class="menu-icon"><img src="https://gardenhighschool.in/wp-content/uploads/2026/03/icon-academic-history.png" alt="Academic History"></span><div class="menu-text-wrap"><span class="menu-title">Academic History</span><span class="menu-desc">Trace the institution’s academic journey through years of high performance at the Boards levels. A history of growth, innovation, and accomplishment.</span></div></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page overlay-menu-item"><a class="" href="https://gardenhighschool.in/achievers/"><span class="menu-icon"><img src="https://gardenhighschool.in/wp-content/uploads/2026/03/icon-achievers-1.png" alt="Achievers"></span><div class="menu-text-wrap"><span class="menu-title">Achievers</span><span class="menu-desc">Celebrate the accomplishments of students and alumni who have excelled across diverse fields. Their success stories reflect the institution’s culture of dedication, excellence and recognizing talent and performance.</span></div></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page overlay-menu-item"><a class="" href="https://gardenhighschool.in/events/"><span class="menu-icon"><img src="https://gardenhighschool.in/wp-content/uploads/2026/03/icon-events.png" alt="Events"></span><div class="menu-text-wrap"><span class="menu-title">Events</span><span class="menu-desc">Stay updated with the institution’s dynamic calendar of academic, cultural, and extracurricular activities. Explore the events that bring creativity, learning, and community engagement together.</span></div></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page overlay-menu-item"><a class="" href="https://gardenhighschool.in/gallery-main/"><span class="menu-icon"><img src="https://gardenhighschool.in/wp-content/uploads/2026/03/icon-gallery.png" alt="Gallery"></span><div class="menu-text-wrap"><span class="menu-title">Gallery</span><span class="menu-desc">Browse memorable moments and visual highlights from campus life and institutional activities. The gallery captures the spirit, energy, and achievements of our community.</span></div></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page overlay-menu-item"><a class="" href="https://gardenhighschool.in/alumni/"><span class="menu-icon"><img src="https://gardenhighschool.in/wp-content/uploads/2026/03/icon-alumni-1.png" alt="Alumni"></span><div class="menu-text-wrap"><span class="menu-title">Alumni</span><span class="menu-desc">Connect with the distinguished network of alumni who continue to uphold the institution’s legacy across the world. Explore their journeys, achievements, and enduring bond with their alma mater.</span></div></a></li></ul>                </div>
+            </div>
+
+            <!-- RIGHT PANEL: White Background -->
+            <div class="overlay-right-panel">
+                <div class="overlay-right-inner">
+
+                    <!-- Logo -->
+                    <div class="overlay-mneu-logo mb-5">
+                        <a href="https://gardenhighschool.in/">
+                            <img src="https://gardenhighschool.in/wp-content/uploads/2026/06/logo-ghs.png" alt="Garden High School">
+                        </a>
+                    </div>
+
+                    <!-- Promo Box -->
+                                        <div class="promo-box">
+                                                <div class="promo-img">
+                            <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/trusty1.jpg" alt="Promo">
+                        </div>
+                                                <div class="promo-info">
+                                                        <h4 class="promo-heading">About Satikanta Guha</h4>
+                                                                                    <div class="promo-text">Satikanta Guha was born in Sunamganj, Sylhet (now in Bangladesh). He was educated at Dhaka Collegiate School, Dhaka, and Hare School and Presidency College, Kolkata...</div>
+                                                                                    <a href="https://skgf.in/about-satikanta-guha/" class="btn-solid btn-sm">Read More</a>
+                                                    </div>
+                    </div>
+
+                    <!-- Social Links -->
+                                        <div class="overlay-footer">
+                        <div class="header-right-info">
+                            <div class="top-info-lgoo">
+                                <a href="https://skgf.in/" target="_blank"><img src="https://gardenhighschool.in/wp-content/uploads/2026/02/skgfLOGO.jpg"></a>                            </div>
+                            <div class="top-info-text">
+                                 <h6 class="top-info-text">Our Group Websites</h6>
+                                <ul>
+<li><a href="https://ghsiiser.in/" target="_blank">Garden High School Kalyani</a></li>
+<li><a href="https://skgf.in/" target="_blank">Satikanta Guha Foundation</a></li>
+</ul>                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+<section class="home-banner">
+    <div class="main-slider slick-initialized slick-slider slick-dotted">
+
+        
+        <div class="slick-list draggable"><div class="slick-track" style="opacity: 1; width: 15360px;"><div class="item slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style="width: 1920px; position: relative; left: 0px; top: 0px; z-index: 999; opacity: 1;" tabindex="0" role="tabpanel" id="slick-slide00" aria-describedby="slick-slide-control00">
+            <div class="image-slide">
+
+                <picture>
+                                        <source media="(max-width: 767px)" srcset="https://gardenhighschool.in/wp-content/uploads/2026/05/Home2-mobile.webp">
+                    
+                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/Home22.webp" alt="Welcome to GHS !" class="image-slide-img">
+                </picture>
+
+            </div>
+
+            <div class="caption">
+                <div class="container">
+                    <div class="overlay">
+                        <div class="slide-content">
+
+                                                        <h1 class="animate-title">Welcome to GHS !</h1>
+                            
+                             <div class="slide-content-inner">
+                                                        <div class="banner-description animate-desc">
+                                <p>Garden High School is an English‑medium, co‑educational CISCE‑affiliated school in Kolkata, offering ICSE (Class X) and ISC (Class XII). Established in 2000 by the Satikanta Guha Foundation, the school is guided by the motto “Knowledge, Wisdom, Emancipation”. </p>
+                            </div>
+                            
+                                                        <div class="banner-actions animate-btn">
+                                <a href="https://www.youtube.com/watch?v=SZk-9bSF1aw" data-fancybox="banner-video-popup" class="btn-banner-video" tabindex="0">
+                                    <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/video-icon.png" alt="">
+                                </a>
+                            </div>
+                                                         </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><div class="item slick-slide" data-slick-index="1" aria-hidden="true" style="width: 1920px; position: relative; left: -1920px; top: 0px; z-index: 998; opacity: 0;" tabindex="-1" role="tabpanel" id="slick-slide01" aria-describedby="slick-slide-control01">
+            <div class="image-slide">
+
+                <picture>
+                                        <source media="(max-width: 767px)" srcset="https://gardenhighschool.in/wp-content/uploads/2026/06/h1.webp">
+                    
+                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/Home3.webp" alt="Welcome to GHS !" class="image-slide-img">
+                </picture>
+
+            </div>
+
+            <div class="caption">
+                <div class="container">
+                    <div class="overlay">
+                        <div class="slide-content">
+
+                                                        <h1 class="animate-title">Welcome to GHS !</h1>
+                            
+                             <div class="slide-content-inner">
+                                                        <div class="banner-description animate-desc">
+                                <p>Garden High School is an English‑medium, co‑educational CISCE‑affiliated school in Kolkata, offering ICSE (Class X) and ISC (Class XII). Established in 2000 by the Satikanta Guha Foundation, the school is guided by the motto “Knowledge, Wisdom, Emancipation”. </p>
+                            </div>
+                            
+                                                        <div class="banner-actions animate-btn">
+                                <a href="https://www.youtube.com/watch?v=SZk-9bSF1aw" data-fancybox="banner-video-popup" class="btn-banner-video" tabindex="-1">
+                                    <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/video-icon.png" alt="">
+                                </a>
+                            </div>
+                                                         </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><div class="item slick-slide" data-slick-index="2" aria-hidden="true" style="width: 1920px; position: relative; left: -3840px; top: 0px; z-index: 998; opacity: 0;" tabindex="-1" role="tabpanel" id="slick-slide02" aria-describedby="slick-slide-control02">
+            <div class="image-slide">
+
+                <picture>
+                                        <source media="(max-width: 767px)" srcset="https://gardenhighschool.in/wp-content/uploads/2026/06/h2.webp">
+                    
+                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/Home4.webp" alt="Senior Computer Laboratory" class="image-slide-img">
+                </picture>
+
+            </div>
+
+            <div class="caption">
+                <div class="container">
+                    <div class="overlay">
+                        <div class="slide-content">
+
+                                                        <h1 class="animate-title">Senior Computer Laboratory</h1>
+                            
+                             <div class="slide-content-inner">
+                                                        <div class="banner-description animate-desc">
+                                <p>Equipped with modern computers configured based on the requirements of the students’ levels. Separate computer laboratories for individual students at the Junior and Middle levels as well.</p>
+                            </div>
+                            
+                                                        <div class="banner-actions animate-btn">
+                                <a href="https://www.youtube.com/watch?v=SZk-9bSF1aw" data-fancybox="banner-video-popup" class="btn-banner-video" tabindex="-1">
+                                    <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/video-icon.png" alt="">
+                                </a>
+                            </div>
+                                                         </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><div class="item slick-slide" data-slick-index="3" aria-hidden="true" style="width: 1920px; position: relative; left: -5760px; top: 0px; z-index: 998; opacity: 0;" tabindex="-1" role="tabpanel" id="slick-slide03" aria-describedby="slick-slide-control03">
+            <div class="image-slide">
+
+                <picture>
+                                        <source media="(max-width: 767px)" srcset="https://gardenhighschool.in/wp-content/uploads/2026/06/h3.webp">
+                    
+                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/Home5.webp" alt="Chemistry Laboratory" class="image-slide-img">
+                </picture>
+
+            </div>
+
+            <div class="caption">
+                <div class="container">
+                    <div class="overlay">
+                        <div class="slide-content">
+
+                                                        <h1 class="animate-title">Chemistry Laboratory</h1>
+                            
+                             <div class="slide-content-inner">
+                                                        <div class="banner-description animate-desc">
+                                <p>GHS has 4 spacious, airy and well-lighted scientific laboratories in all for Physics, Chemistry, Biology and Home Science.</p>
+                            </div>
+                            
+                                                        <div class="banner-actions animate-btn">
+                                <a href="https://www.youtube.com/watch?v=SZk-9bSF1aw" data-fancybox="banner-video-popup" class="btn-banner-video" tabindex="-1">
+                                    <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/video-icon.png" alt="">
+                                </a>
+                            </div>
+                                                         </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><div class="item slick-slide" data-slick-index="4" aria-hidden="true" style="width: 1920px; position: relative; left: -7680px; top: 0px; z-index: 998; opacity: 0;" tabindex="-1" role="tabpanel" id="slick-slide04" aria-describedby="slick-slide-control04">
+            <div class="image-slide">
+
+                <picture>
+                                        <source media="(max-width: 767px)" srcset="https://gardenhighschool.in/wp-content/uploads/2026/06/h4.webp">
+                    
+                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/Home6.webp" alt="Library" class="image-slide-img">
+                </picture>
+
+            </div>
+
+            <div class="caption">
+                <div class="container">
+                    <div class="overlay">
+                        <div class="slide-content">
+
+                                                        <h1 class="animate-title">Library</h1>
+                            
+                             <div class="slide-content-inner">
+                                                        <div class="banner-description animate-desc">
+                                <p>The heart of GHS is its library that has a collection of over 20,000 books including a rich collection of reference books.</p>
+                            </div>
+                            
+                                                        <div class="banner-actions animate-btn">
+                                <a href="https://www.youtube.com/watch?v=SZk-9bSF1aw" data-fancybox="banner-video-popup" class="btn-banner-video" tabindex="-1">
+                                    <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/video-icon.png" alt="">
+                                </a>
+                            </div>
+                                                         </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><div class="item slick-slide" data-slick-index="5" aria-hidden="true" style="width: 1920px; position: relative; left: -9600px; top: 0px; z-index: 998; opacity: 0;" tabindex="-1" role="tabpanel" id="slick-slide05" aria-describedby="slick-slide-control05">
+            <div class="image-slide">
+
+                <picture>
+                                        <source media="(max-width: 767px)" srcset="https://gardenhighschool.in/wp-content/uploads/2026/06/h5.webp">
+                    
+                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/Home7.webp" alt="Robotics and AI Lab" class="image-slide-img">
+                </picture>
+
+            </div>
+
+            <div class="caption">
+                <div class="container">
+                    <div class="overlay">
+                        <div class="slide-content">
+
+                                                        <h1 class="animate-title">Robotics and AI Lab</h1>
+                            
+                             <div class="slide-content-inner">
+                                                        <div class="banner-description animate-desc">
+                                <p>Robotics and Artificial Intelligence have been included in the curriculum for Classes VI to VIII. Pupils of Class IX can opt for Robotics and Artificial Intelligence as a sixth optional subject as well.</p>
+                            </div>
+                            
+                                                        <div class="banner-actions animate-btn">
+                                <a href="https://www.youtube.com/watch?v=SZk-9bSF1aw" data-fancybox="banner-video-popup" class="btn-banner-video" tabindex="-1">
+                                    <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/video-icon.png" alt="">
+                                </a>
+                            </div>
+                                                         </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><div class="item slick-slide" data-slick-index="6" aria-hidden="true" style="width: 1920px; position: relative; left: -11520px; top: 0px; z-index: 998; opacity: 0;" tabindex="-1" role="tabpanel" id="slick-slide06" aria-describedby="slick-slide-control06">
+            <div class="image-slide">
+
+                <picture>
+                                        <source media="(max-width: 767px)" srcset="https://gardenhighschool.in/wp-content/uploads/2026/06/h6.webp">
+                    
+                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/Home8.webp" alt="Nursery Classroom" class="image-slide-img">
+                </picture>
+
+            </div>
+
+            <div class="caption">
+                <div class="container">
+                    <div class="overlay">
+                        <div class="slide-content">
+
+                                                        <h1 class="animate-title">Nursery Classroom</h1>
+                            
+                             <div class="slide-content-inner">
+                                                        <div class="banner-description animate-desc">
+                                <p>At the nursery level, a child’s process of growing out of oneself is made happy and pleasant through an abundance of colour, play, music, rhyme, and rhythm.</p>
+                            </div>
+                            
+                                                        <div class="banner-actions animate-btn">
+                                <a href="https://www.youtube.com/watch?v=SZk-9bSF1aw" data-fancybox="banner-video-popup" class="btn-banner-video" tabindex="-1">
+                                    <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/video-icon.png" alt="">
+                                </a>
+                            </div>
+                                                         </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><div class="item slick-slide" data-slick-index="7" aria-hidden="true" style="width: 1920px; position: relative; left: -13440px; top: 0px; z-index: 998; opacity: 0;" tabindex="-1" role="tabpanel" id="slick-slide07" aria-describedby="slick-slide-control07">
+            <div class="image-slide">
+
+                <picture>
+                                        <source media="(max-width: 767px)" srcset="https://gardenhighschool.in/wp-content/uploads/2026/06/h7.webp">
+                    
+                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/Home9.webp" alt="Accolades for School" class="image-slide-img">
+                </picture>
+
+            </div>
+
+            <div class="caption">
+                <div class="container">
+                    <div class="overlay">
+                        <div class="slide-content">
+
+                                                        <h1 class="animate-title">Accolades for School</h1>
+                            
+                             <div class="slide-content-inner">
+                                                        <div class="banner-description animate-desc">
+                                <p>Pupils of GHS participate in several inter-School competitions and bring laurels to the School.</p>
+                            </div>
+                            
+                                                        <div class="banner-actions animate-btn">
+                                <a href="https://www.youtube.com/watch?v=SZk-9bSF1aw" data-fancybox="banner-video-popup" class="btn-banner-video" tabindex="-1">
+                                    <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/video-icon.png" alt="">
+                                </a>
+                            </div>
+                                                         </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div></div></div>
+
+        
+        
+
+        
+        
+
+        
+        
+
+        
+        
+
+        
+        
+
+        
+        
+
+        
+        
+
+                
+    <ul class="slick-dots" style="" role="tablist"><li class="slick-active" role="presentation"><button type="button" role="tab" id="slick-slide-control00" aria-controls="slick-slide00" aria-label="1 of 8" tabindex="0" aria-selected="true">1</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control01" aria-controls="slick-slide01" aria-label="2 of 8" tabindex="-1">2</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control02" aria-controls="slick-slide02" aria-label="3 of 8" tabindex="-1">3</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control03" aria-controls="slick-slide03" aria-label="4 of 8" tabindex="-1">4</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control04" aria-controls="slick-slide04" aria-label="5 of 8" tabindex="-1">5</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control05" aria-controls="slick-slide05" aria-label="6 of 8" tabindex="-1">6</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control06" aria-controls="slick-slide06" aria-label="7 of 8" tabindex="-1">7</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control07" aria-controls="slick-slide07" aria-label="8 of 8" tabindex="-1">8</button></li></ul></div>
+
+    <!-- KEEP THIS -->
+    <div class="scroll-fiexd-icon">
+        <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/scroll-fixed-icon.png" alt="">
+    </div>
+
+    <!-- Section: Result 2025 (Floating Block) -->
+        <div class="result-floating-container">
+        <div class="container">
+            <div class="result-floating-block">
+                <div class="result-card-outer">
+                    <div class="result-card">
+                        <button class="close-result" onclick="this.closest('.result-floating-block').style.display='none'">
+                            <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/close-icon.png" alt="">
+                        </button>
+                        <div class="result-body">
+                                                        <h3 class="result-card-heading">Top Achievers 2026</h3>
+                                                        <div class="result-image">
+                                                                <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/ghs-top-ICSE-2026-640.jpg" alt="Result">
+                                                            </div>
+                        </div>
+                                                <div class="result-footer">
+                            <a href="https://gardenhighschool.in/academic-history/" class="btn-solid btn-yellow">More</a>
+                        </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</section>
+
+
+<!-- News & Events Section -->
+<section class="news-events-section sc-pt-70 sc-pb-70">
+    <div class="container">
+        <div class="row animatedParent animateOnce" data-sequence="600">
+            <div class="col-lg-9 col-md-8">
+            <div class="row">
+             <!-- What's New -->
+            <div class="col-lg-6 what-new-wrapper animated fadeInUpShort go" data-id="1">
+                <div class="section-title-wrapper">
+                    <h2 class="section-title fs-32">Congratulations <span>!</span></h2>
+                </div>
+                <div class="whats-new-item">
+                    <div class="news-ia">
+                        <h4 class="news-main-title fs-20">All-India School Scrabble Championship 2026</h4>
+                        <p class="news-meta-text">Ujaan Raychoudhury (VI G) and Preyasi Sarkar (VII F) qualified for the National Finalist Tournament. The event provided the participants an enriching opportunity to sharpen their vocabulary, strategic thinking and problem-solving skills while enjoying the spirit of healthy competition...</p>
+						<a href="https://gardenhighschool.in/newsevent/all-india-school-scrabble-championship-2026/" class="btn-bordered go">More</a>
+                    </div>
+                    <div class="news-thumb">
+                        <a href="https://gardenhighschool.in/newsevent/all-india-school-scrabble-championship-2026/"><img src="https://gardenhighschool.in/wp-content/uploads/2026/10/scrahome.webp" class="img-fluid" alt="All-India School Scrabble Championship 2026"></a>
+                    </div>
+                </div>
+
+            </div> 
+              <!-- News Updates -->
+            <div class="col-lg-6 news-events-wrapper animated fadeInUpShort" data-id="2">
+                <div class="news-scroll-col">
+                    <div class="section-title-wrapper">
+                        <h2 class="section-title fs-32">What's <span>New</span></h2>
+                    </div>
+                    
+              <!-- What's New -->
+                <div>
+                <div class="whats-new-item">
+                    <div class="news-ia">
+                        <h4 class="news-main-title fs-20">Career counselling by AIMS Global New Zealand</h4>
+                        <p class="news-meta-text">A career counselling session was conducted at Garden High School by AIMS Global, New Zealand, a career guidance organization, on 1 October 2026 for pupils of Classes XI and XII (Humanities). The session focused on higher education opportunities in New Zealand...</p>
+						<a href="https://gardenhighschool.in/newsevent/career-counselling-by-aims-global-new-zealand/" class="btn-bordered go">More</a>
+                    </div>
+                    <div class="news-thumb">
+                        <a href="https://gardenhighschool.in/newsevent/career-counselling-by-aims-global-new-zealand/"><img src="https://gardenhighschool.in/wp-content/uploads/2026/10/aimshome.webp" class="img-fluid" alt="Career counselling by AIMS Global New Zealand"></a>
+                    </div>
+                </div>
+               </div>
+
+                </div>
+            </div>
+            </div>
+            </div>
+             <div class="col-lg-3 col-md-4" animated="" fadeinupshort"="" data-id="3">
+            <!-- Right Panel Banners -->    
+                <div class="events-calendar-col">
+
+                    <div class="section-title-wrapper">
+                        <h2 class="section-title fs-32">Quick <span>Links</span></h2>
+                    </div>
+                    <div class="events-calendar-wrapper">
+                        
+
+                        <div class="alumni-banner">
+                            <a href="https://gardenhighschool.in/careers-ghs/" target="_blank">
+                                <img src="https://gardenhighschool.in/wp-content/uploads/2026/07/right-banner-career.png" alt="" class="img-fluid w-100">
+                            </a>
+                        </div>
+
+                        <div class="portal-icas-logos">
+                            <a href="https://www.skgferp.in" target="_blank">
+                                <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/banner-icas-new.png" alt="" class="img-fluid w-100">
+                            </a>
+                        </div>
+
+                        <div class="past-events-cta">
+                            <a href="https://gardenhighschool.in/transport_facility/" target="_blank">
+                                <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/banner-transport.png" alt="" class="img-fluid w-100">
+                            </a>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+            
+            </div>            
+
+        
+            
+                <!-- Birthday Slider -->
+                <div class="birthday-widget">
+                    <div class="birthday-card-outer">
+                        <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/happy-birthday.png" alt="Happy Birthday" class="bday-stamp">
+                        <div class="birthday-slider-container">
+                            
+                            <div class="slick-birthday slick-initialized slick-slider slick-dotted">
+
+                                
+                                <div class="slick-list draggable"><div class="slick-track" style="opacity: 1; width: 1302px; transform: translate3d(0px, 0px, 0px);"><div class="bday-slide slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style="width: 211px;" tabindex="0" role="tabpanel" id="slick-slide10" aria-describedby="slick-slide-control10">
+                                    <div class="bday-profile-card">
+
+                                        <div class="bday-photo">
+                                            <img src="https://www.skgferp.in/iCAS/Document-Library/Student/GARDEN%20HIGH%20SCHOOL/ICSE/ICSE%202026-27/20160162/20160162.jpg" alt="SARAKSHI  MONDAL">
+                                        </div>
+
+                                        <div class="bday-details">
+                                            <h6>SARAKSHI  MONDAL</h6>
+                                            <p>
+                                                Class -
+                                                VIII-E                                            </p>
+                                        </div>
+
+                                    </div>
+                                </div><div class="bday-slide slick-slide slick-active" data-slick-index="1" aria-hidden="false" style="width: 211px;" tabindex="0" role="tabpanel" id="slick-slide11">
+                                    <div class="bday-profile-card">
+
+                                        <div class="bday-photo">
+                                            <img src="https://www.skgferp.in/iCAS/Document-Library/Student/GARDEN%20HIGH%20SCHOOL/ICSE/ICSE%202026-27/20170129/20170129.jpg" alt="ADYITRI  PAL">
+                                        </div>
+
+                                        <div class="bday-details">
+                                            <h6>ADYITRI  PAL</h6>
+                                            <p>
+                                                Class -
+                                                VII-D                                            </p>
+                                        </div>
+
+                                    </div>
+                                </div><div class="bday-slide slick-slide slick-active" data-slick-index="2" aria-hidden="false" style="width: 211px;" tabindex="0" role="tabpanel" id="slick-slide12" aria-describedby="slick-slide-control11">
+                                    <div class="bday-profile-card">
+
+                                        <div class="bday-photo">
+                                            <img src="https://www.skgferp.in/iCAS/Document-Library/Student/GARDEN%20HIGH%20SCHOOL/ICSE/ICSE%202026-27/20170132/20170132.jpg" alt="ARYOSRESHTHO  MUKHERJEE">
+                                        </div>
+
+                                        <div class="bday-details">
+                                            <h6>ARYOSRESHTHO  MUKHERJEE</h6>
+                                            <p>
+                                                Class -
+                                                VII-D                                            </p>
+                                        </div>
+
+                                    </div>
+                                </div><div class="bday-slide slick-slide slick-active" data-slick-index="3" aria-hidden="false" style="width: 211px;" tabindex="0" role="tabpanel" id="slick-slide13">
+                                    <div class="bday-profile-card">
+
+                                        <div class="bday-photo">
+                                            <img src="https://www.skgferp.in/iCAS/Document-Library/Student/GARDEN%20HIGH%20SCHOOL/ICSE/ICSE%202026-27/20200372/20200372.jpg" alt="SMITAKSHI  MAITY">
+                                        </div>
+
+                                        <div class="bday-details">
+                                            <h6>SMITAKSHI  MAITY</h6>
+                                            <p>
+                                                Class -
+                                                V-D                                            </p>
+                                        </div>
+
+                                    </div>
+                                </div><div class="bday-slide slick-slide slick-active" data-slick-index="4" aria-hidden="false" style="width: 211px;" tabindex="0" role="tabpanel" id="slick-slide14" aria-describedby="slick-slide-control12">
+                                    <div class="bday-profile-card">
+
+                                        <div class="bday-photo">
+                                            <img src="https://www.skgferp.in/iCAS/Document-Library/Student/GARDEN%20HIGH%20SCHOOL/ICSE/ICSE%202026-27/20220101/20220101.jpg" alt="HARISH  SARDAR">
+                                        </div>
+
+                                        <div class="bday-details">
+                                            <h6>HARISH  SARDAR</h6>
+                                            <p>
+                                                Class -
+                                                II-C                                            </p>
+                                        </div>
+
+                                    </div>
+                                </div><div class="bday-slide slick-slide slick-active" data-slick-index="5" aria-hidden="false" style="width: 211px;" tabindex="0" role="tabpanel" id="slick-slide15">
+                                    <div class="bday-profile-card">
+
+                                        <div class="bday-photo">
+                                            <img src="https://www.skgferp.in/iCAS/Document-Library/Student/GARDEN%20HIGH%20SCHOOL/ICSE/ICSE%202026-27/20220307/20220307.jpg" alt="REYANSH   CHETRY">
+                                        </div>
+
+                                        <div class="bday-details">
+                                            <h6>REYANSH   CHETRY</h6>
+                                            <p>
+                                                Class -
+                                                II-A                                            </p>
+                                        </div>
+
+                                    </div>
+                                </div></div></div>
+
+                                
+                                
+
+                                
+                                
+
+                                
+                                
+
+                                
+                                
+
+                                
+                                
+
+                                
+                            <ul class="slick-dots" role="tablist"><li class="slick-active" role="presentation"><button type="button" role="tab" id="slick-slide-control10" aria-controls="slick-slide10" aria-label="1 of 1" tabindex="0" aria-selected="true">1</button></li></ul></div>
+
+                                                    </div>
+                    </div>
+                </div>        
+        
+        
+        
+    </div>
+</section>
+
+<!-- School Highlights Section -->
+<section class="school-highlights sc-pt-70 sc-pb-70 bg-navy text-white secGradientBorder">
+    <div class="container">
+        <div class="animatedParent animateOnce text-center">
+            <h2 class="section-title fs-32 animated fadeInDown text-white">School <span>Highlights</span></h2>
+        </div>
+        <div class="row animatedParent animateOnce" data-sequence="250">
+                        <div class="col-lg-4 animated fadeInUpShort" data-id="1">
+                <div class="highlight-item-card">
+                    <h3 class="highlight-item-title fs-32 ">Academic <span>Excellence<span></span></span></h3>
+                    <p class="highlight-item-desc">The school runs from Pre Nursery to Class XII through Pre Primary, Primary, Middle, Secondary, and Higher Secondary departments. The School educates its pupils to think independently and rationally focusing on understanding, questioning and continuous assessment rather than rote learning. The teacher-pupil ratio is around 1:20.</p>
+                    <div class="highlight-item-link">
+                        <a href="https://gardenhighschool.in/academics-2/" class="circle-arrow-link">
+                                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/academic.png" alt="" class="icon-img">
+                                                        <span class="arrow-hover"><i class="fa fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+                        <div class="col-lg-4 animated fadeInUpShort" data-id="2">
+                <div class="highlight-item-card">
+                    <h3 class="highlight-item-title fs-32 ">Co-curricular <span>Excellence</span></h3>
+                    <p class="highlight-item-desc">Co curricular activities are integral and diverse including music, art, sports, robotics, public speaking etc. Activity Clubs such as Scouts &amp; Guides, Quiz Club, Nature Club, Film Club and several others help build confidence, teamwork and community awareness.</p>
+                    <div class="highlight-item-link">
+                        <a href="https://gardenhighschool.in/activity-clubs/" class="circle-arrow-link">
+                                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/curricular.png" alt="" class="icon-img">
+                                                        <span class="arrow-hover"><i class="fa fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+                        <div class="col-lg-4 animated fadeInUpShort" data-id="3">
+                <div class="highlight-item-card">
+                    <h3 class="highlight-item-title fs-32 ">Extra-curricular <span>Excellence</span></h3>
+                    <p class="highlight-item-desc">The school regularly hosts debates, quizzes, exhibitions, sports meets and cultural programmes. Pupils are encouraged to participate in the inter-House School events, the inter-School events and pursue such faculties in their own capacity.</p>
+                    <div class="highlight-item-link">
+                        <a href="https://gardenhighschool.in/events/" class="circle-arrow-link">
+                                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/extra.png" alt="" class="icon-img">
+                                                        <span class="arrow-hover"><i class="fa fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials-dynamic sc-pt-70 sc-pb-70">
+    <div class="container">
+
+        <div class="row">
+            <div class="col-lg-4" data-id="4">
+                  <div class="text-center young-title animatedParent animateOnce">
+                    <h2 class="section-title fs-32 animated fadeInDown">The Young <span>Achievers</span></h2>
+                    <div class="custom-dots-nav"></div>
+                </div>                     
+                    <div class="news-scroll-wrapper">
+                        <div class="news-scroll-box custom-scrollbar">
+                            <ul class="vertical-news-list">
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/all-india-school-scrabble-championship-2026/" class="news-list-link">
+                                        <h5 class="news-item-title">All-India School Scrabble Championship 2026</h5>
+                                        <span class="news-item-date">October 3, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/vibgyor-2026/" class="news-list-link">
+                                        <h5 class="news-item-title">Vibgyor 2026</h5>
+                                        <span class="news-item-date">October 1, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/j-c-dey-memorial-inter-school-elocution-competition-2026-on-swami-vivekananda/" class="news-list-link">
+                                        <h5 class="news-item-title">J.C. Dey Memorial Inter-School Elocution Competition 2026 on Swami Vivekananda</h5>
+                                        <span class="news-item-date">September 28, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/district-roller-skating-championship/" class="news-list-link">
+                                        <h5 class="news-item-title">District Roller Skating Championship</h5>
+                                        <span class="news-item-date">September 20, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/frank-anthony-memorial-inter-school-debate-competition-stage-2-senior-category/" class="news-list-link">
+                                        <h5 class="news-item-title">Frank Anthony Memorial Inter-School Debate Competition Stage 2, Senior Category</h5>
+                                        <span class="news-item-date">August 27, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/west-bengal-state-school-championship-2026-karate-competition/" class="news-list-link">
+                                        <h5 class="news-item-title">West Bengal State School Championship 2026 – Karate Competition</h5>
+                                        <span class="news-item-date">August 23, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/blue-n-white-inter-junior-school-quiz/" class="news-list-link">
+                                        <h5 class="news-item-title">Blue ‘n’ White Inter Junior School Quiz</h5>
+                                        <span class="news-item-date">August 18, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/cascade-2026/" class="news-list-link">
+                                        <h5 class="news-item-title">Cascade 2026</h5>
+                                        <span class="news-item-date">August 8, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/quaestio-2026/" class="news-list-link">
+                                        <h5 class="news-item-title">Quaestio 2026</h5>
+                                        <span class="news-item-date">August 7, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/sri-aurobindo-memorial-inter-school-competition/" class="news-list-link">
+                                        <h5 class="news-item-title">Sri Aurobindo Memorial Inter-School Competition</h5>
+                                        <span class="news-item-date">August 1, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/quantum-qubit-2026/" class="news-list-link">
+                                        <h5 class="news-item-title">Quantum Qubit 2026</h5>
+                                        <span class="news-item-date">July 31, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/kcc-ramjhol-4-0/" class="news-list-link">
+                                        <h5 class="news-item-title">KCC Ramjhol 4.0</h5>
+                                        <span class="news-item-date">July 30, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/alaap-2026/" class="news-list-link">
+                                        <h5 class="news-item-title">Alaap 2026</h5>
+                                        <span class="news-item-date">July 28, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/participation-in-the-global-summer-institute-at-duke-kunshan-university/" class="news-list-link">
+                                        <h5 class="news-item-title">Participation in the Global Summer Institute at Duke Kunshan University</h5>
+                                        <span class="news-item-date">July 24, 2026</span>
+                                    </a>
+                                </li>
+                                                            </ul>
+                        </div>
+                        
+                    </div>
+
+            </div>            
+            <div class="col-lg-4" data-id="5">
+                
+                 <div class="text-center parent-speak animatedParent animateOnce">
+                    <h2 class="section-title fs-32 animated fadeInDown">Parent <span>Speak</span></h2>
+                    <div class="custom-dots-nav"></div>
+                </div>  
+                
+
+                
+                <div class="slick-testimonials animatedParent animateOnce slick-initialized slick-slider slick-dotted">
+                                        <div class="slick-list draggable" style="height: 357px;"><div class="slick-track" style="opacity: 1; width: 3570px; transform: translate3d(-510px, 0px, 0px);"><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="-1" id="" aria-hidden="true" style="width: 470px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                My daughter Anwesa Chattopadhyay was a student of Garden High School from Nursery to Class XII (2007-2021). I feel the school focuses a lot on academics and under its guidance it was easier to give the Board examinations. I really wish the school encourages extra-curricular activities more. My daughter had a good experience with her teachers and according to her this school gave one of the best times of her life.                            </div>
+                            <a data-fancybox="" data-src="#parent-modal-1846" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/apar.jpg" alt="Dr Aparajita Nag">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Dr Aparajita Nag</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    My daughter Anwesa Chattopadhyay was a student of Garden High School from Nursery to Class XII (2007-2021). I feel the school focuses a lot on academics and under its guidance it was easier to give the Board examinations. I really wish the school encourages extra-curricular activities more. My daughter had a good experience with her teachers and according to her this school gave one of the best times of her life.                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/apar.jpg" alt="Dr Aparajita Nag">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Dr Aparajita Nag                                        <span class="designation">Parent</span>
+                                    </h6>
+                                    <p class="location">Anwesa Chattopadhyay, ISC (2020 - 21)</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style="width: 470px;" tabindex="0" role="tabpanel" id="slick-slide20" aria-describedby="slick-slide-control20">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                Garden High School was an integral part of our son’s journey from the Junior Section to Grade 12. Over the years, the school provided not only a strong academic foundation but also immense support towards his overall personality development. The dedication of the teachers, the nurturing environment, and the emphasis on values, discipline, and co-curricular excellence helped shape him into a confident and well-rounded individual. As parents, we remain deeply grateful to the school for its continuous guidance and encouragement throughout those formative years.                            </div>
+                            <a data-fancybox="" data-src="#parent-modal-156" href="javascript:;" class="read-more-btn" tabindex="0"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="parent-modal-156" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/b1.jpg" alt="Baishakhi Sinha">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Baishakhi Sinha</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    Garden High School was an integral part of our son’s journey from the Junior Section to Grade 12. Over the years, the school provided not only a strong academic foundation but also immense support towards his overall personality development. The dedication of the teachers, the nurturing environment, and the emphasis on values, discipline, and co-curricular excellence helped shape him into a confident and well-rounded individual. As parents, we remain deeply grateful to the school for its continuous guidance and encouragement throughout those formative years.                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/b1.jpg" alt="Baishakhi Sinha">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Baishakhi Sinha                                        <span class="designation">Parent</span>
+                                    </h6>
+                                    <p class="location">Shambo Sinha, ISC (2019-20)</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide" data-slick-index="1" aria-hidden="true" style="width: 470px;" tabindex="-1" role="tabpanel" id="slick-slide21" aria-describedby="slick-slide-control21">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                My daughter has been studying at Garden High School since Nursery 1 in 2015, and our experience has been very positive. The junior section was extremely caring and ensured that learning was enjoyable for young children. Even during the COVID-19 lockdown, the school conducted regular online classes with individual attention and encouraged activities like yoga, music, and creative sessions. In middle school, the focus shifted to discipline, academic excellence, and co-curricular development, where she actively participated in activities such as debate, elocution, Model United Nations, the GHS Film Club, and many more, enhancing her confidence and skills.  Currently in Class 9, she continues to benefit from the school’s academic rigor and emphasis on answering with precision, and overall, I am fully satisfied with my decision to enroll her here.                            </div>
+                            <a data-fancybox="" data-src="#parent-modal-154" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="parent-modal-154" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/Maitri.jpg" alt="Maitry Sinha">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Maitry Sinha</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    My daughter has been studying at Garden High School since Nursery 1 in 2015, and our experience has been very positive. The junior section was extremely caring and ensured that learning was enjoyable for young children. Even during the COVID-19 lockdown, the school conducted regular online classes with individual attention and encouraged activities like yoga, music, and creative sessions. In middle school, the focus shifted to discipline, academic excellence, and co-curricular development, where she actively participated in activities such as debate, elocution, Model United Nations, the GHS Film Club, and many more, enhancing her confidence and skills.  Currently in Class 9, she continues to benefit from the school’s academic rigor and emphasis on answering with precision, and overall, I am fully satisfied with my decision to enroll her here.                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/Maitri.jpg" alt="Maitry Sinha">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Maitry Sinha                                        <span class="designation">Parent</span>
+                                    </h6>
+                                    <p class="location">Kalpita Roy, Class IX C (2026-27)</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide" data-slick-index="2" aria-hidden="true" style="width: 470px;" tabindex="-1" role="tabpanel" id="slick-slide22" aria-describedby="slick-slide-control22">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                My daughter Anwesa Chattopadhyay was a student of Garden High School from Nursery to Class XII (2007-2021). I feel the school focuses a lot on academics and under its guidance it was easier to give the Board examinations. I really wish the school encourages extra-curricular activities more. My daughter had a good experience with her teachers and according to her this school gave one of the best times of her life.                            </div>
+                            <a data-fancybox="" data-src="#parent-modal-1846" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="parent-modal-1846" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/apar.jpg" alt="Dr Aparajita Nag">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Dr Aparajita Nag</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    My daughter Anwesa Chattopadhyay was a student of Garden High School from Nursery to Class XII (2007-2021). I feel the school focuses a lot on academics and under its guidance it was easier to give the Board examinations. I really wish the school encourages extra-curricular activities more. My daughter had a good experience with her teachers and according to her this school gave one of the best times of her life.                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/apar.jpg" alt="Dr Aparajita Nag">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Dr Aparajita Nag                                        <span class="designation">Parent</span>
+                                    </h6>
+                                    <p class="location">Anwesa Chattopadhyay, ISC (2020 - 21)</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="3" id="" aria-hidden="true" style="width: 470px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                Garden High School was an integral part of our son’s journey from the Junior Section to Grade 12. Over the years, the school provided not only a strong academic foundation but also immense support towards his overall personality development. The dedication of the teachers, the nurturing environment, and the emphasis on values, discipline, and co-curricular excellence helped shape him into a confident and well-rounded individual. As parents, we remain deeply grateful to the school for its continuous guidance and encouragement throughout those formative years.                            </div>
+                            <a data-fancybox="" data-src="#parent-modal-156" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/b1.jpg" alt="Baishakhi Sinha">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Baishakhi Sinha</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    Garden High School was an integral part of our son’s journey from the Junior Section to Grade 12. Over the years, the school provided not only a strong academic foundation but also immense support towards his overall personality development. The dedication of the teachers, the nurturing environment, and the emphasis on values, discipline, and co-curricular excellence helped shape him into a confident and well-rounded individual. As parents, we remain deeply grateful to the school for its continuous guidance and encouragement throughout those formative years.                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/b1.jpg" alt="Baishakhi Sinha">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Baishakhi Sinha                                        <span class="designation">Parent</span>
+                                    </h6>
+                                    <p class="location">Shambo Sinha, ISC (2019-20)</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="4" id="" aria-hidden="true" style="width: 470px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                My daughter has been studying at Garden High School since Nursery 1 in 2015, and our experience has been very positive. The junior section was extremely caring and ensured that learning was enjoyable for young children. Even during the COVID-19 lockdown, the school conducted regular online classes with individual attention and encouraged activities like yoga, music, and creative sessions. In middle school, the focus shifted to discipline, academic excellence, and co-curricular development, where she actively participated in activities such as debate, elocution, Model United Nations, the GHS Film Club, and many more, enhancing her confidence and skills.  Currently in Class 9, she continues to benefit from the school’s academic rigor and emphasis on answering with precision, and overall, I am fully satisfied with my decision to enroll her here.                            </div>
+                            <a data-fancybox="" data-src="#parent-modal-154" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/Maitri.jpg" alt="Maitry Sinha">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Maitry Sinha</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    My daughter has been studying at Garden High School since Nursery 1 in 2015, and our experience has been very positive. The junior section was extremely caring and ensured that learning was enjoyable for young children. Even during the COVID-19 lockdown, the school conducted regular online classes with individual attention and encouraged activities like yoga, music, and creative sessions. In middle school, the focus shifted to discipline, academic excellence, and co-curricular development, where she actively participated in activities such as debate, elocution, Model United Nations, the GHS Film Club, and many more, enhancing her confidence and skills.  Currently in Class 9, she continues to benefit from the school’s academic rigor and emphasis on answering with precision, and overall, I am fully satisfied with my decision to enroll her here.                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/02/Maitri.jpg" alt="Maitry Sinha">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Maitry Sinha                                        <span class="designation">Parent</span>
+                                    </h6>
+                                    <p class="location">Kalpita Roy, Class IX C (2026-27)</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="5" id="" aria-hidden="true" style="width: 470px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                My daughter Anwesa Chattopadhyay was a student of Garden High School from Nursery to Class XII (2007-2021). I feel the school focuses a lot on academics and under its guidance it was easier to give the Board examinations. I really wish the school encourages extra-curricular activities more. My daughter had a good experience with her teachers and according to her this school gave one of the best times of her life.                            </div>
+                            <a data-fancybox="" data-src="#parent-modal-1846" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/apar.jpg" alt="Dr Aparajita Nag">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Dr Aparajita Nag</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    My daughter Anwesa Chattopadhyay was a student of Garden High School from Nursery to Class XII (2007-2021). I feel the school focuses a lot on academics and under its guidance it was easier to give the Board examinations. I really wish the school encourages extra-curricular activities more. My daughter had a good experience with her teachers and according to her this school gave one of the best times of her life.                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/apar.jpg" alt="Dr Aparajita Nag">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Dr Aparajita Nag                                        <span class="designation">Parent</span>
+                                    </h6>
+                                    <p class="location">Anwesa Chattopadhyay, ISC (2020 - 21)</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div></div></div>
+                                        
+                                        
+                                    <ul class="slick-dots" style="" role="tablist"><li class="slick-active" role="presentation"><button type="button" role="tab" id="slick-slide-control20" aria-controls="slick-slide20" aria-label="1 of 3" tabindex="0" aria-selected="true">1</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control21" aria-controls="slick-slide21" aria-label="2 of 3" tabindex="-1">2</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control22" aria-controls="slick-slide22" aria-label="3 of 3" tabindex="-1">3</button></li></ul></div>
+            </div>
+            
+            <div class="col-lg-4" data-id="6">
+                   <div class="text-center news-events animatedParent animateOnce">
+                    <h2 class="section-title fs-32 animated fadeInDown">News <span>&amp; Events </span></h2>
+                    <div class="custom-dots-nav"></div>
+                </div>                     
+                    <div class="news-scroll-wrapper">
+                        <div class="news-scroll-box custom-scrollbar">
+                            <ul class="vertical-news-list">
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/career-counselling-by-aims-global-new-zealand/" class="news-list-link">
+                                        <h5 class="news-item-title">Career counselling by AIMS Global New Zealand</h5>
+                                        <span class="news-item-date">October 1, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/career-counselling-by-stratosphere-education/" class="news-list-link">
+                                        <h5 class="news-item-title">Career Counselling by Stratosphere Education</h5>
+                                        <span class="news-item-date">September 29, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/career-counselling-by-education-pathways/" class="news-list-link">
+                                        <h5 class="news-item-title">Career counselling by Education Pathways</h5>
+                                        <span class="news-item-date">September 28, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/world-heart-day-2026/" class="news-list-link">
+                                        <h5 class="news-item-title">World Heart Day 2026</h5>
+                                        <span class="news-item-date">September 23, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/psycon-2026/" class="news-list-link">
+                                        <h5 class="news-item-title">Psycon 2026</h5>
+                                        <span class="news-item-date">September 11, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/independence-day-2026/" class="news-list-link">
+                                        <h5 class="news-item-title">INDEPENDENCE DAY 2026</h5>
+                                        <span class="news-item-date">August 15, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/university-fair-by-kic-univassist/" class="news-list-link">
+                                        <h5 class="news-item-title">University Fair by KIC UnivAssist</h5>
+                                        <span class="news-item-date">August 13, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/young-minds-digital-india-supporting-census-2027-generation-of-awareness-about-self-enumeration/" class="news-list-link">
+                                        <h5 class="news-item-title">Young Minds, Digital India: Supporting Census 2027 – Generation of Awareness about Self-enumeration</h5>
+                                        <span class="news-item-date">August 11, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/road-safety-awareness-workshop/" class="news-list-link">
+                                        <h5 class="news-item-title">Road Safety Awareness Workshop</h5>
+                                        <span class="news-item-date">August 3, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/all-india-school-scrabble-tournament-2026-regional-workshop/" class="news-list-link">
+                                        <h5 class="news-item-title">All-India School Scrabble Tournament 2026 Regional Workshop</h5>
+                                        <span class="news-item-date">August 1, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/navigating-early-years-parenting-with-purpose/" class="news-list-link">
+                                        <h5 class="news-item-title">Navigating Early Years – Parenting with Purpose</h5>
+                                        <span class="news-item-date">August 1, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/careerscope-2026-the-ghs-career-counselling-session/" class="news-list-link">
+                                        <h5 class="news-item-title">Careerscope 2026 – The GHS Career Counselling Session</h5>
+                                        <span class="news-item-date">July 31, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/at-the-table-with-dr-king/" class="news-list-link">
+                                        <h5 class="news-item-title">At the Table with Dr. King</h5>
+                                        <span class="news-item-date">July 16, 2026</span>
+                                    </a>
+                                </li>
+                                                                <li class="news-list-item">
+                                    <a href="https://gardenhighschool.in/newsevent/van-mahotxav-2026-small-steps-towards-a-greener-home/" class="news-list-link">
+                                        <h5 class="news-item-title">Van Mahotxav 2026: Small Steps Towards a Greener Home</h5>
+                                        <span class="news-item-date">July 9, 2026</span>
+                                    </a>
+                                </li>
+                                                            </ul>
+                        </div>
+                        
+                    </div>
+
+            </div>             
+            
+        </div>
+    </div>
+</section>
+
+<!-- Admission CTA Banner -->
+<section class="admission-cta-banner sc-pt-60 sc-pb-60 text-center text-white">
+    <div class="container animatedParent animateOnce">
+        <h2 class="cta-heading text-white animated fadeInUpShort fs-32">Want to know more about the admission process ?        </h2>
+        <p class="cta-info animated fadeInUpShort" data-id="1">Mail us here: <a href="mailto:admissions@ghseconnect.in">admissions@ghseconnect.in</a>
+        </p>
+        <div class="mt-4 animated fadeInUpShort" data-id="2">
+            <a href="https://wa.me/919830847607" class="btn-solid" target="_blank"> <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/whatusappnoew.png" alt=""> Contact
+                Now</a>
+        </div>
+    </div>
+</section>
+
+
+<!-- Testimonials Section -->
+<section class="testimonials-dynamic sc-pt-70 sc-pb-70" style="background-color:#adb3ff24">
+    <div class="container">
+        <div class="text-center animatedParent animateOnce">
+            <h2 class="section-title fs-32 animated fadeInUpShort">
+               Alumni <span>Speak</span>  <a href="https://gardenhighschool.in/alumni/"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details" width="20px" height="20px"></a>
+            </h2>
+            <div class="custom-dots-nav"></div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="testimonials-cpt-slider animatedParent animateOnce slick-initialized slick-slider slick-dotted">
+                                        <div class="slick-list draggable"><div class="slick-track" style="opacity: 1; width: 7480px; transform: translate3d(-1496px, 0px, 0px);"><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="-2" id="" aria-hidden="true" style="width: 708px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                Garden High School provides an excellent balance between strong academics and a wide range of co-curricular activities including Music, Art &amp; Craft, Games, Debates, and Dance. The library is exceptionally well equipped, offering a rich collection of books across many subjects that encourage curiosity and learning. Teachers are supportive, approachable, and always willing to guide students both academically and personally. Overall, Garden High School fosters a friendly environment that promotes healthy learning and meaningful academic achievement.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-526" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Somdutta-Chakraborty.jpg" alt="Somdutta Chakraborty">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Somdutta Chakraborty</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    Garden High School provides an excellent balance between strong academics and a wide range of co-curricular activities including Music, Art &amp; Craft, Games, Debates, and Dance. The library is exceptionally well equipped, offering a rich collection of books across many subjects that encourage curiosity and learning. Teachers are supportive, approachable, and always willing to guide students both academically and personally. Overall, Garden High School fosters a friendly environment that promotes healthy learning and meaningful academic achievement.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Somdutta-Chakraborty.jpg" alt="Somdutta Chakraborty">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Somdutta Chakraborty                                        <span class="designation">B.A English Honours</span>
+                                    </h6>
+                                    <p class="location">Presidency University</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="-1" id="" aria-hidden="true" style="width: 708px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                I was the 9th student of the school and have attended from the first day of school on April 9th 2001 till the end till I passed out from school.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-502" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Passport-Photo-Rudra-Pratap-Chakraborty-Rudra-Chakraborty.jpg" alt="Rudra Pratap Chakraborty">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Rudra Pratap Chakraborty</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    I was the 9th student of the school and have attended from the first day of school on April 9th 2001 till the end till I passed out from school.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Passport-Photo-Rudra-Pratap-Chakraborty-Rudra-Chakraborty.jpg" alt="Rudra Pratap Chakraborty">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Rudra Pratap Chakraborty                                        <span class="designation">Senior Wealth Manager</span>
+                                    </h6>
+                                    <p class="location">Kolkata-West Bengal</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style="width: 708px;" tabindex="0" role="tabpanel" id="slick-slide30" aria-describedby="slick-slide-control30">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                Academically it gave me the necessary background I needed for my later years.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-520" href="javascript:;" class="read-more-btn" tabindex="0"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="alumni-modal-520" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Arka-Roychoudhury-scaled.jpeg" alt="Arka Roychoudhury">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Arka Roychoudhury</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    Academically it gave me the necessary background I needed for my later years.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Arka-Roychoudhury-scaled.jpeg" alt="Arka Roychoudhury">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Arka Roychoudhury                                        <span class="designation">Systems Modelling and Simulation Engineer</span>
+                                    </h6>
+                                    <p class="location">Teoresi Modena</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-active" data-slick-index="1" aria-hidden="false" style="width: 708px;" tabindex="0" role="tabpanel" id="slick-slide31">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                I would like to credit or blame Garden High for all that I am, and all that I couldn't be.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-528" href="javascript:;" class="read-more-btn" tabindex="0"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="alumni-modal-528" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Sourit-Chakraborty.jpg" alt="Sourit Chakraborty">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Sourit Chakraborty</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    I would like to credit or blame Garden High for all that I am, and all that I couldn't be.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Sourit-Chakraborty.jpg" alt="Sourit Chakraborty">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Sourit Chakraborty                                        <span class="designation">Software Development Specialist</span>
+                                    </h6>
+                                    <p class="location">Amdocs DVCI</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide" data-slick-index="2" aria-hidden="true" style="width: 708px;" tabindex="-1" role="tabpanel" id="slick-slide32" aria-describedby="slick-slide-control31">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                Garden High School provides an excellent balance between strong academics and a wide range of co-curricular activities including Music, Art &amp; Craft, Games, Debates, and Dance. The library is exceptionally well equipped, offering a rich collection of books across many subjects that encourage curiosity and learning. Teachers are supportive, approachable, and always willing to guide students both academically and personally. Overall, Garden High School fosters a friendly environment that promotes healthy learning and meaningful academic achievement.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-526" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="alumni-modal-526" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Somdutta-Chakraborty.jpg" alt="Somdutta Chakraborty">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Somdutta Chakraborty</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    Garden High School provides an excellent balance between strong academics and a wide range of co-curricular activities including Music, Art &amp; Craft, Games, Debates, and Dance. The library is exceptionally well equipped, offering a rich collection of books across many subjects that encourage curiosity and learning. Teachers are supportive, approachable, and always willing to guide students both academically and personally. Overall, Garden High School fosters a friendly environment that promotes healthy learning and meaningful academic achievement.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Somdutta-Chakraborty.jpg" alt="Somdutta Chakraborty">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Somdutta Chakraborty                                        <span class="designation">B.A English Honours</span>
+                                    </h6>
+                                    <p class="location">Presidency University</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide" data-slick-index="3" aria-hidden="true" style="width: 708px;" tabindex="-1" role="tabpanel" id="slick-slide33">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                I was the 9th student of the school and have attended from the first day of school on April 9th 2001 till the end till I passed out from school.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-502" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="alumni-modal-502" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Passport-Photo-Rudra-Pratap-Chakraborty-Rudra-Chakraborty.jpg" alt="Rudra Pratap Chakraborty">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Rudra Pratap Chakraborty</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    I was the 9th student of the school and have attended from the first day of school on April 9th 2001 till the end till I passed out from school.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Passport-Photo-Rudra-Pratap-Chakraborty-Rudra-Chakraborty.jpg" alt="Rudra Pratap Chakraborty">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Rudra Pratap Chakraborty                                        <span class="designation">Senior Wealth Manager</span>
+                                    </h6>
+                                    <p class="location">Kolkata-West Bengal</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="4" id="" aria-hidden="true" style="width: 708px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                Academically it gave me the necessary background I needed for my later years.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-520" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Arka-Roychoudhury-scaled.jpeg" alt="Arka Roychoudhury">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Arka Roychoudhury</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    Academically it gave me the necessary background I needed for my later years.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Arka-Roychoudhury-scaled.jpeg" alt="Arka Roychoudhury">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Arka Roychoudhury                                        <span class="designation">Systems Modelling and Simulation Engineer</span>
+                                    </h6>
+                                    <p class="location">Teoresi Modena</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="5" id="" aria-hidden="true" style="width: 708px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                I would like to credit or blame Garden High for all that I am, and all that I couldn't be.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-528" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Sourit-Chakraborty.jpg" alt="Sourit Chakraborty">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Sourit Chakraborty</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    I would like to credit or blame Garden High for all that I am, and all that I couldn't be.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Sourit-Chakraborty.jpg" alt="Sourit Chakraborty">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Sourit Chakraborty                                        <span class="designation">Software Development Specialist</span>
+                                    </h6>
+                                    <p class="location">Amdocs DVCI</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="6" id="" aria-hidden="true" style="width: 708px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                Garden High School provides an excellent balance between strong academics and a wide range of co-curricular activities including Music, Art &amp; Craft, Games, Debates, and Dance. The library is exceptionally well equipped, offering a rich collection of books across many subjects that encourage curiosity and learning. Teachers are supportive, approachable, and always willing to guide students both academically and personally. Overall, Garden High School fosters a friendly environment that promotes healthy learning and meaningful academic achievement.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-526" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Somdutta-Chakraborty.jpg" alt="Somdutta Chakraborty">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Somdutta Chakraborty</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    Garden High School provides an excellent balance between strong academics and a wide range of co-curricular activities including Music, Art &amp; Craft, Games, Debates, and Dance. The library is exceptionally well equipped, offering a rich collection of books across many subjects that encourage curiosity and learning. Teachers are supportive, approachable, and always willing to guide students both academically and personally. Overall, Garden High School fosters a friendly environment that promotes healthy learning and meaningful academic achievement.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Somdutta-Chakraborty.jpg" alt="Somdutta Chakraborty">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Somdutta Chakraborty                                        <span class="designation">B.A English Honours</span>
+                                    </h6>
+                                    <p class="location">Presidency University</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div><div class="testi-card-slide animated fadeInUpShort slick-slide slick-cloned" data-slick-index="7" id="" aria-hidden="true" style="width: 708px;" tabindex="-1">
+                        <div class="testi-inner-card">
+                            <div class="testi-msg">
+                                I was the 9th student of the school and have attended from the first day of school on April 9th 2001 till the end till I passed out from school.
+                            </div>
+                            <a data-fancybox="" data-src="#alumni-modal-502" href="javascript:;" class="read-more-btn" tabindex="-1"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details"></a>
+                            
+                            <div id="" class="ghs-speak-modal">
+                                <div class="testi-profile modal-testi-profile">
+                                    <div class="profile-thumb modal-profile-thumb">
+                                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Passport-Photo-Rudra-Pratap-Chakraborty-Rudra-Chakraborty.jpg" alt="Rudra Pratap Chakraborty">
+                                    </div>
+                                    <div class="profile-meta modal-profile-meta">
+                                        <h6 class="name modal-name">Rudra Pratap Chakraborty</h6>
+                                    </div>
+                                </div>
+                                <div class="testi-msg-full">
+                                    I was the 9th student of the school and have attended from the first day of school on April 9th 2001 till the end till I passed out from school.
+                                </div>
+                            </div>
+                            <div class="testi-profile">
+                                <div class="profile-thumb">
+                                    <img src="https://gardenhighschool.in/wp-content/uploads/2026/04/Passport-Photo-Rudra-Pratap-Chakraborty-Rudra-Chakraborty.jpg" alt="Rudra Pratap Chakraborty">
+                                </div>
+                                <div class="profile-meta">
+                                    <h6 class="name">Rudra Pratap Chakraborty                                        <span class="designation">Senior Wealth Manager</span>
+                                    </h6>
+                                    <p class="location">Kolkata-West Bengal</p>
+                                </div>
+                            </div>
+                            <div class="quote-bg">
+                                <img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/quate.png" alt="">
+                            </div>
+                        </div>
+                    </div></div></div>
+                                        
+                                        
+                                        
+                                    <ul class="slick-dots" style="" role="tablist"><li class="slick-active" role="presentation"><button type="button" role="tab" id="slick-slide-control30" aria-controls="slick-slide30" aria-label="1 of 2" tabindex="0" aria-selected="true">1</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control31" aria-controls="slick-slide32" aria-label="2 of 2" tabindex="-1">2</button></li></ul></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Photo Gallery Section -->
+<section class="photo-gallery-module sc-pt-70 sc-pb-70">
+    <div class="container">
+        <div class="text-center gallery-header align-items-center animatedParent animateOnce">
+            <h2 class="section-title fs-32 animated fadeInLeftShort">Image <span>Gallery</span> <a href="https://gardenhighschool.in/gallery ?&gt;"><img src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/images/arrow-right.png" alt="Details" width="20px" height="20px"></a></h2>
+            <!--div class="gallery-cta">
+                <a href="<php echo esc_url( home_url( '/' ) ); ?>gallery" class="btn-bordered animated fadeInRightShort">More</a>
+            </div-->
+        </div>
+        <div class="homepage-gallery-grid animatedParent animateOnce">
+            <div class="gallery-grid-wrapper animated fadeInUpShort">
+                                <div class="gallery-grid-item item-1">
+                    <a href="https://gardenhighschool.in/gallery/concord-2026-calcutta-boys-school-fest/" class="gallery-item-link">
+                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/09/conhome.webp" alt="Concord 2026 – Calcutta Boys’ School Fest">
+                        <div class="gallery-hover-overlay">
+                            <div class="overlay-content">
+                                <h4 class="gallery-title">Concord 2026 – Calcutta Boys’ School Fest</h4>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                                <div class="gallery-grid-item item-2">
+                    <a href="https://gardenhighschool.in/gallery/cascade-2026/" class="gallery-item-link">
+                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/08/home-3.webp" alt="Cascade 2026">
+                        <div class="gallery-hover-overlay">
+                            <div class="overlay-content">
+                                <h4 class="gallery-title">Cascade 2026</h4>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                                <div class="gallery-grid-item item-3">
+                    <a href="https://gardenhighschool.in/gallery/independence-day-2026/" class="gallery-item-link">
+                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/08/gal.webp" alt="Independence Day 2026">
+                        <div class="gallery-hover-overlay">
+                            <div class="overlay-content">
+                                <h4 class="gallery-title">Independence Day 2026</h4>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                                <div class="gallery-grid-item item-4">
+                    <a href="https://gardenhighschool.in/gallery/careerscope-2026-the-ghs-career-counselling-session/" class="gallery-item-link">
+                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/08/home-1.webp" alt="Careerscope 2026 – The GHS Career Counselling Session">
+                        <div class="gallery-hover-overlay">
+                            <div class="overlay-content">
+                                <h4 class="gallery-title">Careerscope 2026 – The GHS Career Counselling Session</h4>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                                <div class="gallery-grid-item item-5">
+                    <a href="https://gardenhighschool.in/gallery/intra-mun/" class="gallery-item-link">
+                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/08/g2.webp" alt="Road Safety Awareness Workshop">
+                        <div class="gallery-hover-overlay">
+                            <div class="overlay-content">
+                                <h4 class="gallery-title">Road Safety Awareness Workshop</h4>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                                <div class="gallery-grid-item item-6">
+                    <a href="https://gardenhighschool.in/gallery/interface/" class="gallery-item-link">
+                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/08/g1.webp" alt="All-India School Scrabble Tournament 2026 Regional Workshop">
+                        <div class="gallery-hover-overlay">
+                            <div class="overlay-content">
+                                <h4 class="gallery-title">All-India School Scrabble Tournament 2026 Regional Workshop</h4>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                                <div class="gallery-grid-item item-7">
+                    <a href="https://gardenhighschool.in/gallery/top-achievers-2026/" class="gallery-item-link">
+                        <img src="https://gardenhighschool.in/wp-content/uploads/2026/05/ghs-top-ICSE-2026-640.jpg" alt="Top Achievers 2026">
+                        <div class="gallery-hover-overlay">
+                            <div class="overlay-content">
+                                <h4 class="gallery-title">Top Achievers 2026</h4>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer id="colophon" class="site-footer" style="background-image: url('https://gardenhighschool.in/wp-content/uploads/2026/02/footer-bg.jpg');">
+    <div class="footer-top-section">
+        <div class="footer-overlay">
+            <div class="container">
+                <div class="row">
+                    <!-- Quick Links Column -->
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                        <div class="footer-widget">
+                            <h5 class="footer-widget-title">Quick Links</h5>
+                             <ul id="menu-footer-menu" class="footer-bottom-menu"><li id="menu-item-21" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21"><a target="_blank" href="https://www.skgferp.in/iCASOnlineAdmGHS/OnlineApplicationForm/RegistrationSearch/RegistrationSearch.aspx">Admission Portal</a></li>
+<li id="menu-item-22" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-22"><a target="_blank" href="https://gardenhighschool.in/careers-ghs/">Careers@GHS</a></li>
+<li id="menu-item-23" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-23"><a target="_blank" href="https://skgferp.in/empappln/employementapplication/AlumniSignup.aspx">Alumni Connect</a></li>
+<li id="menu-item-24" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-24"><a target="_blank" href="https://gardenhighschool.in/transport_facility/">School Bus Routes</a></li>
+<li id="menu-item-25" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-25"><a target="_blank" href="https://gardenhighschool.in/wp-content/uploads/2026/05/GHS_Holiday_List_26-27.pdf">Holiday List</a></li>
+<li id="menu-item-44" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-44"><a target="_blank" href="https://gardenhighschool.in/about-us/">About Us</a></li>
+</ul>                        </div>
+                    </div>
+
+                    <!-- Map Column -->
+                    <div class="col-lg-5 col-md-6 mb-4 mb-lg-0">
+                        <div class="footer-map-container">
+                             <div class="footer-map-inner">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7371.167094767372!2d88.39196300000002!3d22.519803!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0276ad77829763%3A0x6112d0dab52b3f87!2sGarden%20High%20School!5e0!3m2!1sen!2sus!4v1771077967321!5m2!1sen!2sus"></iframe>                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Column -->
+                    <div class="col-lg-4 col-md-12">
+                        <div class="footer-widget contact-widget">
+                            <h5 class="footer-widget-title">Contact Informations</h5>
+                            <div class="contact-info-list">
+                                <div class="contact-info-item">
+                                    <h6 class="contact-label"><i class="fa fa-circle yellow-dot"></i> Direct Enquiries:</h6>
+                                    <div class="contact-value">
+                                        <p class="phone-number">(91) 33 24413804 / 3805 / 4131</p>
+                                        <p class="timings">Weekdays: from 9.00 AM to 1.00 PM</p>
+                                        <p class="timings mb-0">Saturdays: from 9.00 AM to 12.00 noon</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-info-item">
+                                    <h6 class="contact-label"><i class="fa fa-circle yellow-dot"></i> Admission Related Information:</h6>
+                                    <div class="contact-value">
+                                        <p><a href="mailto: admissions@ghseconnect.in"> admissions@ghseconnect.in</a></p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-info-item">
+                                    <h6 class="contact-label"><i class="fa fa-circle yellow-dot"></i> General Information:</h6>
+                                    <div class="contact-value">
+                                        <p><a href="mailto:info@gardenhighschool.org">info@gardenhighschool.org</a></p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="footer-social-links">
+                                                                    <ul class="social-icons">
+                                                                                    <li>
+                                                <a href="https://www.youtube.com/c/GardenHighSchoolKolkata" target="_blank">
+                                                    <i class="fa fa-youtube-play"></i>
+                                                </a>
+                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.facebook.com/GardenHighSchool" target="_blank">
+                                                    <i class="fa fa-facebook"></i>
+                                                </a>
+                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.instagram.com/garden_high_school/" target="_blank">
+                                                    <i class="fa fa-instagram"></i>
+                                                </a>
+                                            </li>
+                                                                            </ul>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="copyright-text">
+                        © 2026 Garden High School. All Rights Reserved.                    </p>
+                </div>
+                <div class="col-md-6">
+                    <div class="footer-bottom-nav text-center text-md-end">
+                        <div class="footer-bottom-flex">
+                            <!--php
+                            wp_nav_menu(
+                                array(
+                                    'theme_location' => 'footer_quick_links',
+                                    'menu_id'        => 'footer-quick-links-menu',
+                                    'container'      => false,
+                                    'menu_class'     => 'footer-menu-links',
+                                    'fallback_cb'    => false,
+                                )
+                            );
+                            -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top -->
+    <a href="javascript:void(0)" id="scroll-to-top" class="scroll-to-top">
+        <i class="fa fa-chevron-up"></i>
+    </a>
+</footer>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/ghstheme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script>
+document.body.classList.remove('no-js');
+//# sourceURL=twenty_twenty_one_supports_js
+</script>
+<script>
+		if ( -1 !== navigator.userAgent.indexOf('MSIE') || -1 !== navigator.appVersion.indexOf('Trident/') ) {
+			document.body.classList.add('is-IE');
+		}
+	//# sourceURL=twentytwentyone_add_ie_class
+</script>
+<script id="wp-hooks-js" src="https://gardenhighschool.in/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://gardenhighschool.in/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="https://gardenhighschool.in/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/gardenhighschool.in\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="https://gardenhighschool.in/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5"></script>
+<script id="wpcf7-redirect-script-js-extra">
+var wpcf7r = {"ajax_url":"https://gardenhighschool.in/wp-admin/admin-ajax.php"};
+//# sourceURL=wpcf7-redirect-script-js-extra
+</script>
+<script id="wpcf7-redirect-script-js" src="https://gardenhighschool.in/wp-content/plugins/wpcf7-redirect/build/assets/frontend-script.js?ver=2c532d7e2be36f6af233"></script>
+<script id="twenty-twenty-one-responsive-embeds-script-js" src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/responsive-embeds.js?ver=7.1.4"></script>
+<script id="main_jquery-js" src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/jquery-3.6.0.min.js?ver=3.6.0"></script>
+<script id="slick_min_js-js" src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/slick.min.js?ver=3.7.6"></script>
+<script id="bootstrap_js-js" src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/bootstrap.bundle.min.js?ver=5.3.0"></script>
+<script id="css3_animate_it_js-js" src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/css3-animate-it.js?ver=3.7.9"></script>
+<script id="jquery_autoscroll_js-js" src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/jquery.autoscroll.js?ver=3.8.2"></script>
+<script id="fancy_js-js" src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/jquery.fancybox.min.js?ver=3.8.2"></script>
+<script id="custom_js-js" src="https://gardenhighschool.in/wp-content/themes/ghstheme/assets/js/custom.js?ver=1174423418"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://gardenhighschool.in/wp-includes/js/wp-emoji-release.min.js?ver=7.1.4"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://gardenhighschool.in/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+
+
+</body></html>
